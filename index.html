@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap"
         rel="stylesheet">
 
     <!-- Anti-cache meta tags -->
@@ -20,24 +20,26 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
 
-    <link rel="stylesheet" href="styles.css?v=1.0.4">
+    <link rel="stylesheet" href="styles.css?v=2.0.1">
 </head>
 
 <body>
-    <!-- Artist Branding (White Background) -->
-    <div class="header-branding-wrapper">
+    <!-- Artist Branding -->
+    <header class="header-branding-wrapper" id="top">
         <div class="header-branding">
             <h1>Paula Valdés Sancy</h1>
             <p class="branding-subtitle">Acrylic and watercolor</p>
         </div>
-    </div>
+    </header>
 
-    <!-- Sticky Navigation (Faint Gray Background) -->
-    <nav class="main-nav-sticky">
+    <!-- Sticky Navigation -->
+    <nav class="main-nav-sticky" aria-label="Navegación principal">
         <ul class="nav-links-simple">
-            <li><a href="#home">Home</a></li>
+            <li><a href="#home">Inicio</a></li>
             <li><a href="#gallery">Obras</a></li>
             <li><a href="#about">Sobre mí</a></li>
+            <li><a href="#experience">Trayectoria</a></li>
+            <li><a href="#awards">Reconocimientos</a></li>
             <li><a href="#contact">Contacto</a></li>
         </ul>
     </nav>
@@ -50,10 +52,12 @@
         </div>
 
         <div class="hero-content-new">
+            <span class="eyebrow">Pucón · Sur de Chile</span>
             <h2 class="hero-title">Bienvenidos</h2>
             <p class="hero-subtext">Explora una mirada poética y emocional a través del color y la textura.</p>
-            <div class="hero-cta">
+            <div class="hero-actions">
                 <a href="#gallery" class="btn-elegant">Explorar colección</a>
+                <a href="#contact" class="btn-ghost">Contacto</a>
             </div>
         </div>
     </section>
@@ -63,17 +67,19 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-text fade-element">
+                    <span class="eyebrow">La artista</span>
                     <h2>Acerca de mí / About me</h2>
                     <p class="es-text">Hola, soy Paula, artista contemporánea chilena radicada en Pucón. Mi trabajo en
                         acrílico y acuarela explora la naturaleza desde una mirada poética y emocional, buscando un
                         equilibrio entre intuición, materia y sensibilidad.</p>
+                    <div class="bio-divider" aria-hidden="true"></div>
                     <p class="en-text">Hi, I'm Paula, a Chilean contemporary artist based in Pucón. My work in
                         watercolor and acrylic explores nature through a poetic and emotional lens, seeking a balance
                         between intuition, materiality, and sensitivity.</p>
                 </div>
                 <div class="about-image fade-element">
-                    <!-- Placeholder for artist portrait -->
-                    <img src="img/Paula Valdes pintando II.jpeg" alt="Paula Valdés Sancy pintando" loading="lazy">
+                    <img src="img/Paula Valdes pintando II.jpeg" alt="Paula Valdés Sancy junto a su obra Mallolafquén"
+                        loading="lazy">
                 </div>
             </div>
         </div>
@@ -82,61 +88,76 @@
     <!-- Gallery Section -->
     <section class="gallery section-padding bg-light" id="gallery">
         <div class="container">
-            <h2 class="section-title fade-element">Obras Seleccionadas</h2>
-            <p class="section-subtitle fade-element">Inspiradas en la naturaleza / My best paintings, inspired by nature
-            </p>
+            <div class="section-header fade-element">
+                <span class="eyebrow">Galería</span>
+                <h2 class="section-title">Obras Seleccionadas</h2>
+                <p class="section-subtitle">Inspiradas en la naturaleza / My best paintings, inspired by nature</p>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
+
+            <!-- Interactive Medium Filters -->
+            <div class="gallery-filters fade-element" role="group" aria-label="Filtrar obras por técnica">
+                <button type="button" class="filter-btn active" data-filter="all">Todas (9)</button>
+                <button type="button" class="filter-btn" data-filter="acrilico">Acrílico</button>
+                <button type="button" class="filter-btn" data-filter="acuarela">Acuarela</button>
+            </div>
 
             <div class="portfolio-grid">
                 <!-- Obra 1 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acrilico" tabindex="0" role="button"
+                    aria-label="Ver obra Alma"
                     onclick="openLightbox('img-alma', 'Alma', 'Acrílico técnica mixta, 50 cm x 70 cm. Entre la bruma y el silencio, una claridad se abre paso. El paisaje no es solo un reflejo del cielo, sino del alma que busca renacer.')">
                     <div class="img-container">
                         <img id="img-alma" src="img/Alma.png" alt="Alma" loading="lazy">
                     </div>
                     <div class="item-info">
                         <h3>Alma</h3>
-                        <p>50 x 70 cm | Acrílico técnica mixta</p>
+                        <p>50 x 70 cm · Acrílico técnica mixta</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 2 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acrilico" tabindex="0" role="button"
+                    aria-label="Ver obra Umbral de luz"
                     onclick="openLightbox('img-umbral', 'Umbral de Luz', 'Acrílico en tela sobre bastidor (2025). 50 cm x 120 cm.')">
                     <div class="img-container">
                         <img id="img-umbral" src="img/Umbral de Luz.png" alt="Umbral de luz" loading="lazy">
                     </div>
                     <div class="item-info">
                         <h3>Umbral de luz</h3>
-                        <p>50 x 120 cm | Acrílico (2025)</p>
+                        <p>50 x 120 cm · Acrílico (2025)</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 3 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acrilico" tabindex="0" role="button"
+                    aria-label="Ver obra Contemplación"
                     onclick="openLightbox('img-contemplacion', 'Contemplación', '70 cm x 100 cm | Acrílico (2026). Evoca la figura femenina mirando el horizonte. Porque la contemplación no es solo del paisaje, también tiene mucho que decir sobre los caminos que hemos recorrido.')">
                     <div class="img-container">
                         <img id="img-contemplacion" src="img/Contemplacion.png" alt="Contemplación" loading="lazy">
                     </div>
                     <div class="item-info">
                         <h3>Contemplación</h3>
-                        <p>70 x 100 cm | Acrílico (2026)</p>
+                        <p>70 x 100 cm · Acrílico (2026)</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 4 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acrilico" tabindex="0" role="button"
+                    aria-label="Ver obra Magic Mountains"
                     onclick="openLightbox('img-magic', 'Magic Mountains', '60 cm x 90 cm | Acrílico (2026). Una obra que evoca la serenidad de los paisajes abiertos, donde el color se funde en suaves transiciones entre el cielo y la tierra.')">
                     <div class="img-container">
                         <img id="img-magic" src="img/Magic Mountains.png" alt="Magic Mountains" loading="lazy">
                     </div>
                     <div class="item-info">
                         <h3>Magic Mountains</h3>
-                        <p>60 x 90 cm | Acrílico (2026)</p>
+                        <p>60 x 90 cm · Acrílico (2026)</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 5 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acuarela" tabindex="0" role="button"
+                    aria-label="Ver obra Fauna en acuarela"
                     onclick="openLightbox('img-flora', 'Flora y fauna en acuarela', '25 cm x 25 cm | Acuarela, papel de algodón 300 grs. En homenaje a todos los seres vivos que habitan nuestro territorio.')">
                     <div class="img-container">
                         <img id="img-flora" src="img/Flora y fauna en acuarela.png" alt="Flora y fauna en acuarela"
@@ -144,24 +165,26 @@
                     </div>
                     <div class="item-info">
                         <h3>Fauna en acuarela</h3>
-                        <p>25 x 25 cm | Acuarela</p>
+                        <p>25 x 25 cm · Acuarela</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 6 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acrilico" tabindex="0" role="button"
+                    aria-label="Ver obra Mallolafquén"
                     onclick="openLightbox('img-lago-ii', 'Mallolafquén', '100 cm x 130 cm | Acrílico. &quot;Mallolafquén&quot;')">
                     <div class="img-container">
                         <img id="img-lago-ii" src="img/Lago II.jpg" alt="Mallolafquén" loading="lazy">
                     </div>
                     <div class="item-info">
                         <h3>Mallolafquén</h3>
-                        <p>100 x 130 cm | Acrílico</p>
+                        <p>100 x 130 cm · Acrílico</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 7 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acuarela" tabindex="0" role="button"
+                    aria-label="Ver obra Danza de las flores"
                     onclick="openLightbox('img-danza-flores', 'Danza de las flores', '61 cm x 91 cm | Acrílico. &quot;Danza de las flores&quot;')">
                     <div class="img-container">
                         <img id="img-danza-flores" src="img/Danza de las flores.png" alt="Danza de las flores"
@@ -169,24 +192,26 @@
                     </div>
                     <div class="item-info">
                         <h3>Danza de las flores</h3>
-                        <p>61 x 91 cm | Acuarela</p>
+                        <p>61 x 91 cm · Acuarela</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 8 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acuarela" tabindex="0" role="button"
+                    aria-label="Ver obra Rododendros"
                     onclick="openLightbox('img-rododendros', 'Rododendros', '61 cm x 91 cm | Acuarela. &quot;Rododendros&quot;')">
                     <div class="img-container">
                         <img id="img-rododendros" src="img/Rododendros.jpg" alt="Rododendros" loading="lazy">
                     </div>
                     <div class="item-info">
                         <h3>Rododendros</h3>
-                        <p>61 x 91 cm | Acuarela</p>
+                        <p>61 x 91 cm · Acuarela</p>
                     </div>
-                </div>
+                </article>
 
                 <!-- Obra 9 -->
-                <div class="portfolio-item fade-element"
+                <article class="portfolio-item fade-element" data-medium="acuarela" tabindex="0" role="button"
+                    aria-label="Ver obra Memorias del bosque"
                     onclick="openLightbox('img-memorias-bosque', 'Memorias del bosque', '61 cm x 91 cm | Acuarela. &quot;Memorias del bosque&quot;')">
                     <div class="img-container">
                         <img id="img-memorias-bosque" src="img/Memorias del bosque.png" alt="Memorias del bosque"
@@ -194,26 +219,44 @@
                     </div>
                     <div class="item-info">
                         <h3>Memorias del bosque</h3>
-                        <p>61 x 91 cm | Acuarela</p>
+                        <p>61 x 91 cm · Acuarela</p>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
     <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox">
-        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+        <button type="button" class="close-lightbox" onclick="closeLightbox()" aria-label="Cerrar">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1)"
+            aria-label="Obra anterior">&#8249;</button>
+        <button type="button" class="lightbox-nav lightbox-next" onclick="navigateLightbox(1)"
+            aria-label="Siguiente obra">&#8250;</button>
         <div class="lightbox-content-wrapper">
-            <img class="lightbox-img" id="lightbox-img" src="">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="">
             <div id="lightbox-caption" class="lightbox-caption"></div>
+            <div class="lightbox-meta-bar">
+                <span id="lightbox-counter" class="lightbox-counter"></span>
+                <a id="lightbox-whatsapp" class="lightbox-inquire" href="#" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor"
+                            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.37z" />
+                    </svg>
+                    Consultar por esta obra
+                </a>
+            </div>
         </div>
     </div>
 
     <!-- Experience Section -->
     <section class="experience section-padding" id="experience">
         <div class="container">
-            <h2 class="section-title fade-element">Educación y Experiencia</h2>
+            <div class="section-header fade-element">
+                <span class="eyebrow">Recorrido</span>
+                <h2 class="section-title">Educación y Experiencia</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
             <div class="timeline">
                 <div class="timeline-item fade-element">
                     <div class="timeline-content">
@@ -242,8 +285,8 @@
                     <div class="timeline-content">
                         <h3>Comunidad y Arte Abstracto Pucón (2024 - Presente)</h3>
                         <p>En 2024, radicada en Pucón, participé en el taller de arte abstracto para adultos de la Casa
-                            de la Cultura, colaborando como voluntaria en el mismo espacio el 2025. Ese año me integré como socia a
-                            la Agrupación de artistas visuales "Arte Abstracto Pucón".</p>
+                            de la Cultura, colaborando como voluntaria en el mismo espacio el 2025. Ese año me integré
+                            como socia a la Agrupación de artistas visuales "Arte Abstracto Pucón".</p>
                     </div>
                 </div>
             </div>
@@ -253,48 +296,73 @@
     <!-- Awards Section -->
     <section class="awards section-padding bg-light" id="awards">
         <div class="container">
-            <h2 class="section-title fade-element">Premiaciones y Reconocimientos</h2>
-            <div class="award-card fade-element">
-                <div class="award-year">2026</div>
-                <div class="award-details">
-                    <h3>Beca para estudios – Programa de Apoyo al desarrollo cultural y de las artes</h3>
-                    <p>Ilustre Municipalidad de Pucón.</p>
-                </div>
+            <div class="section-header fade-element">
+                <span class="eyebrow">Hitos</span>
+                <h2 class="section-title">Premiaciones y Reconocimientos</h2>
+                <div class="section-divider" aria-hidden="true"></div>
             </div>
-            <div class="award-card fade-element">
-                <div class="award-year">2026</div>
-                <div class="award-details">
-                    <h3> Seleccionada para formar parte de la Residencia en Teatro Educativo de las Artes de Panguipulli en el marco de la temática "Enredados con plantas mágicas"</h3>
-                    <p>Región de los Ríos.</p>
+            <div class="awards-list">
+                <div class="award-card fade-element">
+                    <div class="award-year">2026</div>
+                    <div class="award-details">
+                        <h3>Beca para estudios – Programa de Apoyo al desarrollo cultural y de las artes</h3>
+                        <p>Ilustre Municipalidad de Pucón.</p>
+                    </div>
                 </div>
-            </div>
-            <div class="award-card fade-element">
-                <div class="award-year">2025</div>
-                <div class="award-details">
-                    <h3>XIII Concurso Regional: "Araucanía de Cordillera a Mar"</h3>
-                    <p>Participación por primera vez en el concurso regional. La obra <strong>"Tierra Viva"</strong> fue
-                        seleccionada para exposición en el XIII Concurso Regional, formando parte de las 22 obras
-                        elegidas entre 110 postulaciones en la Galería Municipal de Arte Temuco.</p>
+                <div class="award-card fade-element">
+                    <div class="award-year">2026</div>
+                    <div class="award-details">
+                        <h3>Seleccionada para formar parte de la Residencia en Teatro Educativo de las Artes de
+                            Panguipulli en el marco de la temática "Enredados con plantas mágicas"</h3>
+                        <p>Región de los Ríos.</p>
+                    </div>
+                </div>
+                <div class="award-card fade-element">
+                    <div class="award-year">2025</div>
+                    <div class="award-details">
+                        <h3>XIII Concurso Regional: "Araucanía de Cordillera a Mar"</h3>
+                        <p>Participación por primera vez en el concurso regional. La obra <strong>"Tierra Viva"</strong>
+                            fue seleccionada para exposición en el XIII Concurso Regional, formando parte de las 22
+                            obras elegidas entre 110 postulaciones en la Galería Municipal de Arte Temuco.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer / Contact -->
-    <footer class="footer section-padding" id="contact">
+    <footer class="footer" id="contact">
         <div class="container">
+            <span class="eyebrow fade-element">Conversemos</span>
             <h2 class="fade-element">Contacto</h2>
-            <p class="fade-element">Pucón, Chile - 2026</p>
+            <p class="footer-location fade-element">Pucón, Chile · 2026</p>
 
             <div class="contact-links fade-element">
                 <a href="mailto:p.valdessancy@gmail.com" class="contact-link">
-                    <span class="icon">✉</span> p.valdessancy@gmail.com
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    p.valdessancy@gmail.com
                 </a>
-                <a href="https://instagram.com/valdessancy" target="_blank" rel="noopener" class="contact-link">
-                    <span class="icon">📷</span> @valdessancy
+                <a href="https://instagram.com/valdessancy" target="_blank" rel="noopener noreferrer"
+                    class="contact-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                    @valdessancy
                 </a>
                 <a href="tel:+56944933271" class="contact-link">
-                    <span class="icon">📞</span> +56 9 44933271
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    +56 9 44933271
                 </a>
             </div>
 
@@ -311,6 +379,7 @@
 
             <div class="footer-bottom">
                 <p>&copy; 2026 Paula Valdés Sancy. Todos los derechos reservados.</p>
+                <a href="#top" class="back-to-top">Volver arriba ↑</a>
             </div>
         </div>
     </footer>
@@ -325,7 +394,7 @@
         </svg>
     </a>
 
-    <script src="script.js?v=1.0.1"></script>
+    <script src="script.js?v=2.0.1"></script>
 </body>
 
 </html>
