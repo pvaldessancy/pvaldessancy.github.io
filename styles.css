@@ -145,15 +145,15 @@ h4 {
 .header-branding-wrapper {
     width: 100%;
     background-color: var(--surface-color);
-    padding: 2.2rem 1.25rem 1.4rem;
+    padding: 2.6rem 1.25rem 1.65rem;
     text-align: center;
     border-bottom: 1px solid var(--border-soft);
 }
 
 .header-branding h1 {
-    font-size: clamp(1.9rem, 4vw, 3rem);
-    letter-spacing: 0.16em;
-    margin-bottom: 0.35rem;
+    font-size: clamp(2.15rem, 4.8vw, 3.6rem);
+    letter-spacing: 0.18em;
+    margin-bottom: 0.4rem;
     color: var(--primary-color);
     text-transform: uppercase;
     font-weight: 400;
@@ -164,8 +164,8 @@ h4 {
     font-style: italic;
     font-weight: 400;
     color: var(--accent-color);
-    font-size: 1.05rem;
-    letter-spacing: 0.06em;
+    font-size: 1.12rem;
+    letter-spacing: 0.08em;
 }
 
 /* Sticky Navigation */
@@ -176,12 +176,68 @@ h4 {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border-soft);
-    padding: 0.75rem 1rem;
+    padding: 0.7rem 1.25rem;
     position: sticky;
     top: 0;
     z-index: 1000;
     pointer-events: auto;
     transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    position: relative;
+}
+
+.lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.2rem 0.65rem;
+    border: 1px solid rgba(31, 43, 46, 0.16);
+    border-radius: var(--radius-pill);
+    background-color: rgba(255, 255, 255, 0.7);
+    position: absolute;
+    right: 0;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 0.2rem 0.25rem;
+    transition: color 0.25s ease;
+}
+
+.lang-btn:hover {
+    color: var(--primary-color);
+}
+
+.lang-btn.active {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.lang-sep {
+    font-size: 0.68rem;
+    color: rgba(31, 43, 46, 0.28);
+    user-select: none;
+}
+
+body[data-lang="es"] [data-lang-only="en"],
+body[data-lang="en"] [data-lang-only="es"] {
+    display: none;
 }
 
 .main-nav-sticky.scrolled {
@@ -245,79 +301,76 @@ h4 {
 /* --- Hero Section --- */
 .hero-new {
     width: 100%;
-    min-height: clamp(420px, 64vh, 660px);
     display: flex;
-    align-items: center;
-    justify-content: center;
+    flex-direction: column;
     position: relative;
     z-index: 1;
     isolation: isolate;
-    overflow: hidden;
-    background-color: #dce8e9;
+    background-color: var(--surface-color);
 }
 
 .hero-img-container {
-    position: absolute;
-    inset: 0;
+    position: relative;
     width: 100%;
-    height: 100%;
+    height: clamp(300px, 46vh, 490px);
+    overflow: hidden;
+    background-color: #dce8e9;
 }
 
 .hero-main-image {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    object-position: center 55%;
     display: block;
     transition: transform 12s ease-out;
 }
 
 .hero-new:hover .hero-main-image {
-    transform: scale(1.04);
+    transform: scale(1.035);
 }
 
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: radial-gradient(
-            ellipse at center,
-            rgba(253, 252, 250, 0.72) 0%,
-            rgba(253, 252, 250, 0.36) 48%,
-            rgba(22, 31, 34, 0.2) 100%
-        );
+    background: linear-gradient(
+        to bottom,
+        rgba(22, 31, 34, 0.02) 0%,
+        rgba(22, 31, 34, 0) 65%,
+        rgba(22, 31, 34, 0.08) 100%
+    );
     z-index: 1;
+    pointer-events: none;
 }
 
 .hero-content-new {
-    position: relative;
-    z-index: 2;
-    max-width: 680px;
-    margin: 2rem 1.25rem;
-    padding: 2.75rem 3rem;
+    width: 100%;
+    padding: 2.35rem 1.5rem 2.6rem;
     text-align: center;
-    background: rgba(253, 252, 250, 0.62);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.75);
-    border-radius: var(--radius-sm);
-    box-shadow: var(--shadow-md);
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.hero-content-new .eyebrow {
+    margin-bottom: 0.4rem;
 }
 
 .hero-title {
-    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-size: clamp(1.5rem, 2.5vw, 1.95rem);
     font-weight: 400;
-    margin-bottom: 0.9rem;
-    letter-spacing: 0.05em;
+    font-style: italic;
+    margin-bottom: 0.55rem;
+    letter-spacing: 0.03em;
     color: var(--primary-color);
 }
 
 .hero-subtext {
-    font-size: clamp(1rem, 1.8vw, 1.15rem);
+    font-size: clamp(0.95rem, 1.4vw, 1.05rem);
     font-weight: 300;
-    margin: 0 auto 2rem;
-    line-height: 1.65;
-    max-width: 520px;
-    color: var(--text-color);
+    margin: 0 auto 1.6rem;
+    line-height: 1.6;
+    max-width: 600px;
+    color: var(--text-light);
 }
 
 .hero-actions {
@@ -325,7 +378,7 @@ h4 {
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 0.9rem;
 }
 
 /* Buttons */
@@ -522,7 +575,7 @@ h4 {
 }
 
 .img-container::after {
-    content: 'Ver obra';
+    content: attr(data-view-label);
     position: absolute;
     top: 50%;
     left: 50%;
@@ -1074,6 +1127,10 @@ h4 {
 
 /* Responsive */
 @media screen and (max-width: 1024px) {
+    .lang-switcher {
+        position: static;
+    }
+
     .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.75rem;
@@ -1155,12 +1212,12 @@ h4 {
         letter-spacing: 0.1em;
     }
 
-    .hero-new {
-        min-height: 460px;
+    .hero-img-container {
+        height: 240px;
     }
 
     .hero-content-new {
-        padding: 2rem 1.5rem;
+        padding: 1.85rem 1.25rem 2.1rem;
     }
 
     .portfolio-grid {
