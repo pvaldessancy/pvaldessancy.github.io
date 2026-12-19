@@ -294,10 +294,14 @@ h4 {
 }
 
 /* About Section */
+.about .container {
+    max-width: 1400px;
+}
+
 .about-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
+    grid-template-columns: 1fr 1.8fr;
+    gap: 3rem;
     align-items: center;
 }
 
