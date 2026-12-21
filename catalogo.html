@@ -20,7 +20,7 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
 
-    <link rel="stylesheet" href="styles.css?v=2.7.0">
+    <link rel="stylesheet" href="styles.css?v=2.8.0">
 </head>
 
 <body data-lang="es">
@@ -108,6 +108,30 @@
         </div>
     </section>
 
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+        <button type="button" class="close-lightbox" onclick="closeLightbox()" aria-label="Cerrar"
+            data-i18n-aria="lightbox.close">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1)"
+            aria-label="Obra anterior" data-i18n-aria="lightbox.prev">&#8249;</button>
+        <button type="button" class="lightbox-nav lightbox-next" onclick="navigateLightbox(1)"
+            aria-label="Siguiente obra" data-i18n-aria="lightbox.next">&#8250;</button>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+            <div class="lightbox-meta-bar">
+                <span id="lightbox-counter" class="lightbox-counter"></span>
+                <a id="lightbox-whatsapp" class="lightbox-inquire" href="#" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor"
+                            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.37z" />
+                    </svg>
+                    <span data-i18n="catalog.buyBtn">Comprar por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <!-- Footer / Contact -->
     <footer class="footer" id="contact">
         <div class="container">
@@ -174,7 +198,7 @@
         </svg>
     </a>
 
-    <script src="catalogo.js?v=2.5.0"></script>
+    <script src="catalogo.js?v=2.8.0"></script>
 </body>
 
 </html>

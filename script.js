@@ -308,6 +308,112 @@ const ARTWORKS = {
             meta: '61 x 91 cm · Watercolor',
             description: '61 cm x 91 cm | Watercolor. "Memories of the Forest"'
         }
+    },
+    jardin: {
+        imgId: 'img-jardin-secreto',
+        es: {
+            cardTitle: 'Jardín secreto',
+            title: 'Jardín secreto',
+            meta: 'Vendido',
+            description: 'Obra vendida. "Jardín secreto"'
+        },
+        en: {
+            cardTitle: 'Secret Garden',
+            title: 'Secret Garden',
+            meta: 'Sold',
+            description: 'Sold artwork. "Secret Garden"'
+        }
+    },
+    volcan: {
+        imgId: 'img-volcan-sur',
+        es: {
+            cardTitle: 'Volcán vista sur',
+            title: 'Volcán vista sur',
+            meta: 'Vendido',
+            description: 'Obra vendida. "Volcán vista sur"'
+        },
+        en: {
+            cardTitle: 'Volcano South View',
+            title: 'Volcano South View',
+            meta: 'Sold',
+            description: 'Sold artwork. "Volcano South View"'
+        }
+    },
+    refugio: {
+        imgId: 'img-refugio-sur',
+        es: {
+            cardTitle: 'Refugio en el sur',
+            title: 'Refugio en el sur',
+            meta: 'Vendido',
+            description: 'Obra vendida. "Refugio en el sur"'
+        },
+        en: {
+            cardTitle: 'Refuge in the South',
+            title: 'Refuge in the South',
+            meta: 'Sold',
+            description: 'Sold artwork. "Refuge in the South"'
+        }
+    },
+    fungi: {
+        imgId: 'img-reino-fungi',
+        es: {
+            cardTitle: 'Reino fungi',
+            title: 'Reino fungi',
+            meta: 'Vendido',
+            description: 'Obra vendida. "Reino fungi"'
+        },
+        en: {
+            cardTitle: 'Fungi Kingdom',
+            title: 'Fungi Kingdom',
+            meta: 'Sold',
+            description: 'Sold artwork. "Fungi Kingdom"'
+        }
+    },
+    peonias: {
+        imgId: 'img-peonias',
+        es: {
+            cardTitle: 'Peonías',
+            title: 'Peonías',
+            meta: 'Vendido',
+            description: 'Obra vendida. "Peonías"'
+        },
+        en: {
+            cardTitle: 'Peonies',
+            title: 'Peonies',
+            meta: 'Sold',
+            description: 'Sold artwork. "Peonies"'
+        }
+    },
+    simultaneo: {
+        imgId: 'img-simultaneo',
+        images: ['img/Simultaneo 1.jpg', 'img/Simultaneo 2.jpg', 'img/Simultaneo 3.jpg'],
+        es: {
+            cardTitle: 'Simultáneo',
+            title: 'Simultáneo',
+            meta: 'Vendido · 3 vistas',
+            description: 'Obra vendida. "Simultáneo" (3 vistas).'
+        },
+        en: {
+            cardTitle: 'Simultaneous',
+            title: 'Simultaneous',
+            meta: 'Sold · 3 views',
+            description: 'Sold artwork. "Simultaneous" (3 views).'
+        }
+    },
+    villarrica: {
+        imgId: 'img-latido-villarrica',
+        es: {
+            cardTitle: 'Latido del Villarrica',
+            title: 'Latido del Villarrica',
+            meta: 'Vendido',
+            description: 'Obra vendida. "Latido del Villarrica"'
+        },
+        en: {
+            cardTitle: 'Heartbeat of Villarrica',
+            title: 'Heartbeat of Villarrica',
+            meta: 'Sold',
+            description: 'Sold artwork. "Heartbeat of Villarrica"'
+        }
     }
 };
 
@@ -335,6 +441,8 @@ const floatWhatsapp = document.getElementById('float-whatsapp');
 let currentLang = 'es';
 let activeItems = [];
 let currentIndex = -1;
+let currentSlideImages = null;
+let currentSlideIndex = 0;
 
 function getNavOffset() {
     return mainNav ? mainNav.offsetHeight : 0;
@@ -496,9 +604,20 @@ function showLightboxItem(index) {
     if (!data) return;
 
     const imgEl = document.getElementById(data.imgId);
-    if (imgEl) {
-        lightboxImg.src = imgEl.src;
-        lightboxImg.alt = data.title;
+    const workKey = item.dataset.work;
+    const workObj = workKey ? ARTWORKS[workKey] : null;
+    if (workObj && Array.isArray(workObj.images) && workObj.images.length > 1) {
+        currentSlideImages = workObj.images;
+        currentSlideIndex = 0;
+        lightboxImg.src = currentSlideImages[0];
+        lightboxImg.alt = `${data.title} (1/${currentSlideImages.length})`;
+    } else {
+        currentSlideImages = null;
+        currentSlideIndex = 0;
+        if (imgEl) {
+            lightboxImg.src = imgEl.src;
+            lightboxImg.alt = data.title;
+        }
     }
 
     lightboxCaption.textContent = '';
@@ -509,7 +628,9 @@ function showLightboxItem(index) {
     lightboxCaption.appendChild(document.createTextNode(data.description));
 
     if (lightboxCounter) {
-        lightboxCounter.textContent = `${currentIndex + 1} / ${activeItems.length}`;
+        lightboxCounter.textContent = currentSlideImages
+            ? `1 / ${currentSlideImages.length}`
+            : `${currentIndex + 1} / ${activeItems.length}`;
     }
 
     if (lightboxWhatsapp) {
@@ -532,6 +653,17 @@ function openLightbox(imgId) {
 
 function navigateLightbox(step) {
     if (!lightbox.classList.contains('open')) return;
+    if (currentSlideImages && currentSlideImages.length > 1) {
+        const nextSlide = currentSlideIndex + step;
+        if (nextSlide >= 0 && nextSlide < currentSlideImages.length) {
+            currentSlideIndex = nextSlide;
+            lightboxImg.src = currentSlideImages[currentSlideIndex];
+            if (lightboxCounter) {
+                lightboxCounter.textContent = `${currentSlideIndex + 1} / ${currentSlideImages.length}`;
+            }
+            return;
+        }
+    }
     showLightboxItem(currentIndex + step);
 }
 

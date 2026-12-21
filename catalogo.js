@@ -44,6 +44,11 @@ const CATALOG_TRANSLATIONS = {
             commBtn: 'Consultar por encargo',
             commMsg: 'Hola Paula, me interesa encargar una obra a pedido.'
         },
+        lightbox: {
+            close: 'Cerrar',
+            prev: 'Obra anterior',
+            next: 'Siguiente obra'
+        },
         contact: {
             eyebrow: 'Conversemos',
             title: 'Contacto',
@@ -97,6 +102,11 @@ const CATALOG_TRANSLATIONS = {
             commDesc: 'I accept commissioned works in acrylic and watercolor tailored to your space. Message me to discuss your idea.',
             commBtn: 'Inquire about a commission',
             commMsg: 'Hi Paula, I would like to inquire about a custom commissioned artwork.'
+        },
+        lightbox: {
+            close: 'Close',
+            prev: 'Previous artwork',
+            next: 'Next artwork'
         },
         contact: {
             eyebrow: 'Let’s talk',
@@ -193,6 +203,70 @@ const CATALOG_ITEMS = [
         sold: false,
         es: { title: 'Memorias del bosque', meta: '61 x 91 cm · Acuarela' },
         en: { title: 'Memories of the Forest', meta: '61 x 91 cm · Watercolor' }
+    },
+    {
+        id: 'jardin',
+        src: 'img/Jardin secreto.jpg',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Jardín secreto', meta: 'Obra vendida' },
+        en: { title: 'Secret Garden', meta: 'Sold artwork' }
+    },
+    {
+        id: 'volcan',
+        src: 'img/Volcan vista sur.png',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Volcán vista sur', meta: 'Obra vendida' },
+        en: { title: 'Volcano South View', meta: 'Sold artwork' }
+    },
+    {
+        id: 'refugio',
+        src: 'img/Refugio en el sur.png',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Refugio en el sur', meta: 'Obra vendida' },
+        en: { title: 'Refuge in the South', meta: 'Sold artwork' }
+    },
+    {
+        id: 'fungi',
+        src: 'img/Reino fungi.png',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Reino fungi', meta: 'Obra vendida' },
+        en: { title: 'Fungi Kingdom', meta: 'Sold artwork' }
+    },
+    {
+        id: 'peonias',
+        src: 'img/Peonias.png',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Peonías', meta: 'Obra vendida' },
+        en: { title: 'Peonies', meta: 'Sold artwork' }
+    },
+    {
+        id: 'simultaneo',
+        src: 'img/Simultaneo 1.jpg',
+        images: ['img/Simultaneo 1.jpg', 'img/Simultaneo 2.jpg', 'img/Simultaneo 3.jpg'],
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Simultáneo', meta: 'Obra vendida · 3 vistas' },
+        en: { title: 'Simultaneous', meta: 'Sold artwork · 3 views' }
+    },
+    {
+        id: 'villarrica',
+        src: 'img/Latido del Villarrica.jpg',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Latido del Villarrica', meta: 'Obra vendida' },
+        en: { title: 'Heartbeat of Villarrica', meta: 'Sold artwork' }
     }
 ];
 
@@ -206,9 +280,86 @@ const langButtons = document.querySelectorAll('.lang-btn');
 const footerWhatsapp = document.getElementById('footer-whatsapp');
 const floatWhatsapp = document.getElementById('float-whatsapp');
 const commissionWhatsapp = document.getElementById('commission-whatsapp');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const lightboxCaption = document.getElementById('lightbox-caption');
+const lightboxCounter = document.getElementById('lightbox-counter');
+const lightboxWhatsapp = document.getElementById('lightbox-whatsapp');
 
 let currentLang = 'es';
 let currentFilter = 'all';
+let visibleItems = [];
+let currentIndex = -1;
+
+function getPriceLabel(item) {
+    if (item.sold) return CATALOG_TRANSLATIONS[currentLang].catalog.sold;
+    const clpValue = Number(item.price.replace(/[^\d]/g, ''));
+    const usdApprox = Math.round(clpValue / CLP_PER_USD);
+    return `${item.price} CLP / ≈ $${usdApprox} USD`;
+}
+
+function showLightboxItem(index) {
+    if (!lightbox || !visibleItems.length) return;
+    currentIndex = (index + visibleItems.length) % visibleItems.length;
+    const item = visibleItems[currentIndex];
+    const info = item[currentLang];
+    const dict = CATALOG_TRANSLATIONS[currentLang].catalog;
+
+    lightboxImg.src = item.src;
+    lightboxImg.alt = info.title;
+
+    lightboxCaption.textContent = '';
+    const strong = document.createElement('strong');
+    strong.textContent = info.title;
+    lightboxCaption.appendChild(strong);
+    lightboxCaption.appendChild(document.createElement('br'));
+    lightboxCaption.appendChild(document.createTextNode(`${info.meta} · ${getPriceLabel(item)}`));
+
+    if (lightboxCounter) {
+        lightboxCounter.textContent = `${currentIndex + 1} / ${visibleItems.length}`;
+    }
+
+    if (lightboxWhatsapp) {
+        if (item.sold) {
+            lightboxWhatsapp.style.display = 'none';
+        } else {
+            lightboxWhatsapp.style.display = 'inline-flex';
+            const msg = encodeURIComponent(dict.buyMsg(info.title, getPriceLabel(item)));
+            lightboxWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+        }
+    }
+}
+
+function openLightbox(index) {
+    if (!lightbox) return;
+    showLightboxItem(index);
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+}
+
+function navigateLightbox(step) {
+    if (!lightbox || !lightbox.classList.contains('open')) return;
+    showLightboxItem(currentIndex + step);
+}
+
+function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+}
+
+if (lightbox) {
+    lightbox.addEventListener('click', e => {
+        if (e.target === lightbox) closeLightbox();
+    });
+}
+
+document.addEventListener('keydown', e => {
+    if (!lightbox || !lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') navigateLightbox(1);
+    if (e.key === 'ArrowLeft') navigateLightbox(-1);
+});
 
 function renderCatalog() {
     if (!catalogGrid) return;
@@ -223,13 +374,25 @@ function renderCatalog() {
         })
         .sort((a, b) => Number(a.sold) - Number(b.sold));
 
-    filtered.forEach(item => {
+    visibleItems = filtered;
+
+    filtered.forEach((item, index) => {
         const info = item[currentLang];
         const card = document.createElement('article');
         card.className = `catalog-card${item.sold ? ' is-sold' : ''}`;
 
         const imgWrap = document.createElement('div');
         imgWrap.className = 'catalog-img-wrap';
+        imgWrap.setAttribute('role', 'button');
+        imgWrap.setAttribute('tabindex', '0');
+        imgWrap.setAttribute('aria-label', info.title);
+        imgWrap.addEventListener('click', () => openLightbox(index));
+        imgWrap.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                openLightbox(index);
+            }
+        });
 
         const img = document.createElement('img');
         img.src = item.src;
@@ -365,6 +528,10 @@ function setLanguage(lang) {
 
     updateFilterCounts();
     renderCatalog();
+
+    if (lightbox && lightbox.classList.contains('open') && currentIndex >= 0) {
+        showLightboxItem(currentIndex);
+    }
 
     try {
         localStorage.setItem('portfolio-lang', currentLang);
