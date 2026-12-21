@@ -151,21 +151,23 @@ h4 {
 }
 
 .header-branding h1 {
+    font-family: 'Cinzel', Georgia, serif;
     font-size: clamp(2.15rem, 4.8vw, 3.6rem);
-    letter-spacing: 0.18em;
-    margin-bottom: 0.4rem;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.15rem;
     color: var(--primary-color);
     text-transform: uppercase;
     font-weight: 400;
 }
 
 .branding-subtitle {
-    font-family: var(--font-heading);
-    font-style: italic;
+    font-family: 'Pinyon Script', cursive;
+    font-style: normal;
     font-weight: 400;
     color: var(--accent-color);
-    font-size: 1.12rem;
-    letter-spacing: 0.08em;
+    font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+    letter-spacing: 0.02em;
+    line-height: 1.2;
 }
 
 /* Sticky Navigation */
