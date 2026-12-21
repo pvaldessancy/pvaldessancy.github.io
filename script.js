@@ -180,13 +180,12 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Alma',
             title: 'Alma',
-            meta: '50 x 70 cm · Acrílico técnica mixta',
-            description: 'Acrílico técnica mixta, 50 cm x 70 cm. Entre la bruma y el silencio, una claridad se abre paso. El paisaje no es solo un reflejo del cielo, sino del alma que busca renacer.'
-        },
+            meta: '70 x 100 cm · Acrílico técnica mixta',
+            description: 'Acrílico técnica mixta, 70 cm x 100 cm'
         en: {
             cardTitle: 'Alma',
             title: 'Alma',
-            meta: '50 x 70 cm · Mixed media acrylic',
+            meta: '70 x 70 cm · Mixed media acrylic',
             description: 'Mixed media acrylic, 50 cm x 70 cm. Between mist and silence, a clarity breaks through. The landscape is not only a reflection of the sky, but of the soul seeking to be reborn.'
         }
     },
