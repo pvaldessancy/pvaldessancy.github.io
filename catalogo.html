@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Catálogo de obras disponibles y precios de Paula Valdés Sancy - Artista Visual Contemporánea.">
+    <title>Catálogo | Paula Valdés Sancy</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Anti-cache meta tags -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <link rel="stylesheet" href="styles.css?v=2.5.0">
+</head>
+
+<body data-lang="es">
+    <!-- Artist Branding -->
+    <header class="header-branding-wrapper" id="top">
+        <div class="header-branding">
+            <h1><a href="index.html" class="brand-link">Paula Valdés Sancy</a></h1>
+            <p class="branding-subtitle" data-i18n="header.subtitle">Acrílico y acuarela</p>
+        </div>
+    </header>
+
+    <!-- Sticky Navigation -->
+    <nav class="main-nav-sticky" aria-label="Navegación principal" data-i18n-aria="nav.aria">
+        <div class="nav-inner">
+            <ul class="nav-links-simple">
+                <li><a href="index.html#home" data-i18n="nav.home">Inicio</a></li>
+                <li><a href="index.html#gallery" data-i18n="nav.gallery">Obras</a></li>
+                <li><a href="catalogo.html" class="active" data-i18n="nav.shop">Comprar</a></li>
+                <li><a href="index.html#about" data-i18n="nav.about">Sobre mí</a></li>
+                <li><a href="index.html#experience" data-i18n="nav.experience">Trayectoria</a></li>
+                <li><a href="index.html#awards" data-i18n="nav.awards">Reconocimientos</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+            </ul>
+
+            <div class="lang-switcher" role="group" aria-label="Idioma / Language">
+                <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+                <span class="lang-sep" aria-hidden="true">|</span>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section section-padding bg-light" id="catalog">
+        <div class="container">
+            <div class="section-header fade-element visible">
+                <span class="eyebrow" data-i18n="catalog.eyebrow">Tienda · Obra original</span>
+                <h2 class="section-title" data-i18n="catalog.title">Catálogo de Obras</h2>
+                <p class="section-subtitle" data-i18n="catalog.subtitle">Piezas originales con precios en pesos
+                    chilenos (CLP) y dólares estadounidenses (USD aprox.). Envíos y coordinación directa por WhatsApp.</p>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
+
+            <!-- Filters -->
+            <div class="gallery-filters fade-element visible" role="group" aria-label="Filtrar catálogo"
+                data-i18n-aria="catalog.filterAria">
+                <button type="button" class="filter-btn active" data-filter="all">Todas</button>
+                <button type="button" class="filter-btn" data-filter="disponible">Disponibles</button>
+                <button type="button" class="filter-btn" data-filter="acrilico">Acrílico</button>
+                <button type="button" class="filter-btn" data-filter="acuarela">Acuarela</button>
+            </div>
+
+            <div class="catalog-grid" id="catalog-grid"></div>
+
+            <!-- Info Strip: Shipping, Framing & Authenticity -->
+            <div class="catalog-info-grid">
+                <div class="catalog-info-card">
+                    <h3 data-i18n="catalog.info1Title">Obra original y firmada</h3>
+                    <p data-i18n="catalog.info1Desc">Cada pieza es única, firmada por la artista y acompañada de certificado de autenticidad.</p>
+                </div>
+                <div class="catalog-info-card">
+                    <h3 data-i18n="catalog.info2Title">Envíos seguros</h3>
+                    <p data-i18n="catalog.info2Desc">Despacho desde Pucón a todo Chile y al extranjero con embalaje protector especializado.</p>
+                </div>
+                <div class="catalog-info-card">
+                    <h3 data-i18n="catalog.info3Title">Enmarcación</h3>
+                    <p data-i18n="catalog.info3Desc">Podemos coordinar marco a medida antes del envío según tu espacio y preferencia.</p>
+                </div>
+            </div>
+
+            <!-- Custom Commissions -->
+            <div class="catalog-commission">
+                <span class="eyebrow" data-i18n="catalog.commEyebrow">A pedido</span>
+                <h3 data-i18n="catalog.commTitle">¿Buscas un tamaño o paleta especial?</h3>
+                <p data-i18n="catalog.commDesc">Realizo encargos personalizados en acrílico y acuarela adaptados a tu espacio. Escríbeme para conversar tu idea.</p>
+                <a id="commission-whatsapp"
+                    href="https://wa.me/56944933271?text=Hola%20Paula%2C%20me%20interesa%20encargar%20una%20obra%20a%20pedido."
+                    target="_blank" rel="noopener noreferrer" class="btn-elegant" data-i18n="catalog.commBtn">Consultar por encargo</a>
+            </div>
+
+            <div class="catalog-back">
+                <a href="index.html#gallery" class="btn-ghost" data-i18n="catalog.backToPortfolio">← Volver al
+                    portafolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <span class="eyebrow fade-element visible" data-i18n="contact.eyebrow">Conversemos</span>
+            <h2 class="fade-element visible" data-i18n="contact.title">Contacto</h2>
+            <p class="footer-location fade-element visible" data-i18n="contact.location">Pucón, Chile · 2026</p>
+
+            <div class="contact-links fade-element visible">
+                <a href="mailto:p.valdessancy@gmail.com" class="contact-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    p.valdessancy@gmail.com
+                </a>
+                <a href="https://instagram.com/valdessancy" target="_blank" rel="noopener noreferrer"
+                    class="contact-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                    @valdessancy
+                </a>
+                <a href="tel:+56944933271" class="contact-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    +56 9 44933271
+                </a>
+            </div>
+
+            <div class="whatsapp-cta fade-element visible">
+                <a id="footer-whatsapp"
+                    href="https://wa.me/56944933271?text=Hola%20Paula%2C%20vi%20tu%20cat%C3%A1logo%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta."
+                    target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                    <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor"
+                            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.37z" />
+                    </svg>
+                    <span data-i18n="contact.whatsappBtn">Escríbeme por WhatsApp</span>
+                </a>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="contact.copyright">&copy; 2026 Paula Valdés Sancy. Todos los derechos reservados.</p>
+                <a href="#top" class="back-to-top" data-i18n="contact.backToTop">Volver arriba ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a id="float-whatsapp"
+        href="https://wa.me/56944933271?text=Hola%20Paula%2C%20vi%20tu%20cat%C3%A1logo%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta."
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Escribir por WhatsApp"
+        title="Escríbeme por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor"
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.37z" />
+        </svg>
+    </a>
+
+    <script src="catalogo.js?v=2.5.0"></script>
+</body>
+
+</html>

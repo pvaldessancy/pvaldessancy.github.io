@@ -14,6 +14,7 @@ const TRANSLATIONS = {
             aria: 'Navegación principal',
             home: 'Inicio',
             gallery: 'Obras',
+            shop: 'Comprar',
             about: 'Sobre mí',
             experience: 'Trayectoria',
             awards: 'Reconocimientos',
@@ -25,12 +26,14 @@ const TRANSLATIONS = {
             title: 'Bienvenidos',
             subtext: 'Explora una mirada poética y emocional a través del color y la textura.',
             ctaGallery: 'Explorar colección',
+            ctaShop: 'Comprar',
             ctaContact: 'Contacto'
         },
         about: {
             eyebrow: 'La artista',
             title: 'Acerca de mí',
-            imgAlt: 'Paula Valdés Sancy junto a su obra Mallolafquén'
+            imgAlt: 'Paula Valdés Sancy junto a su obra Mallolafquén',
+            followIg: 'Seguir en Instagram'
         },
         gallery: {
             eyebrow: 'Galería',
@@ -95,6 +98,7 @@ const TRANSLATIONS = {
             aria: 'Main navigation',
             home: 'Home',
             gallery: 'Works',
+            shop: 'Buy',
             about: 'About',
             experience: 'Experience',
             awards: 'Awards',
@@ -106,12 +110,14 @@ const TRANSLATIONS = {
             title: 'Welcome',
             subtext: 'Explore a poetic and emotional gaze shaped through color and texture.',
             ctaGallery: 'Explore collection',
+            ctaShop: 'Buy',
             ctaContact: 'Contact'
         },
         about: {
             eyebrow: 'The artist',
             title: 'About me',
-            imgAlt: 'Paula Valdés Sancy beside her painting Mallolafquén'
+            imgAlt: 'Paula Valdés Sancy beside her painting Mallolafquén',
+            followIg: 'Follow on Instagram'
         },
         gallery: {
             eyebrow: 'Gallery',
