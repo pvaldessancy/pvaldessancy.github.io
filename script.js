@@ -182,11 +182,12 @@ const ARTWORKS = {
             title: 'Alma',
             meta: '70 x 100 cm · Acrílico técnica mixta',
             description: 'Acrílico técnica mixta, 70 cm x 100 cm'
+        },
         en: {
             cardTitle: 'Alma',
             title: 'Alma',
-            meta: '70 x 70 cm · Mixed media acrylic',
-            description: 'Mixed media acrylic, 50 cm x 70 cm. Between mist and silence, a clarity breaks through. The landscape is not only a reflection of the sky, but of the soul seeking to be reborn.'
+            meta: '70 x 100 cm · Mixed media acrylic',
+            description: 'Mixed media acrylic, 70 cm x 100 cm.'
         }
     },
     umbral: {
@@ -194,14 +195,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Umbral de luz',
             title: 'Umbral de Luz',
-            meta: '50 x 120 cm · Acrílico (2025)',
-            description: 'Acrílico en tela sobre bastidor (2025). 50 cm x 120 cm.'
+            meta: '50 x 120 cm · Acrílico',
+            description: 'Acrílico en tela sobre bastidor. 50 cm x 120 cm.'
         },
         en: {
             cardTitle: 'Threshold of Light',
             title: 'Threshold of Light',
-            meta: '50 x 120 cm · Acrylic (2025)',
-            description: 'Acrylic on stretched canvas (2025). 50 cm x 120 cm.'
+            meta: '50 x 120 cm · Acrylic',
+            description: 'Acrylic on stretched canvas. 50 cm x 120 cm.'
         }
     },
     contemplacion: {
@@ -209,14 +210,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Contemplación',
             title: 'Contemplación',
-            meta: '70 x 100 cm · Acrílico (2026)',
-            description: '70 cm x 100 cm | Acrílico (2026). Evoca la figura femenina mirando el horizonte. Porque la contemplación no es solo del paisaje, también tiene mucho que decir sobre los caminos que hemos recorrido.'
+            meta: '70 x 100 cm · Acrílico',
+            description: '70 cm x 100 cm | Acrílico. Evoca la figura femenina mirando el horizonte. Porque la contemplación no es solo del paisaje, también tiene mucho que decir sobre los caminos que hemos recorrido.'
         },
         en: {
             cardTitle: 'Contemplation',
             title: 'Contemplation',
-            meta: '70 x 100 cm · Acrylic (2026)',
-            description: '70 cm x 100 cm | Acrylic (2026). Evokes the feminine figure gazing at the horizon. For contemplation is not only about the landscape, it also speaks deeply about the paths we have walked.'
+            meta: '70 x 100 cm · Acrylic',
+            description: '70 cm x 100 cm | Acrylic. Evokes the feminine figure gazing at the horizon. For contemplation is not only about the landscape, it also speaks deeply about the paths we have walked.'
         }
     },
     magic: {
@@ -224,14 +225,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Magic Mountains',
             title: 'Magic Mountains',
-            meta: '60 x 90 cm · Acrílico (2026)',
-            description: '60 cm x 90 cm | Acrílico (2026). Una obra que evoca la serenidad de los paisajes abiertos, donde el color se funde en suaves transiciones entre el cielo y la tierra.'
+            meta: '60 x 90 cm · Acrílico',
+            description: '60 cm x 90 cm | Acrílico. Una obra que evoca la serenidad de los paisajes abiertos, donde el color se funde en suaves transiciones entre el cielo y la tierra.'
         },
         en: {
             cardTitle: 'Magic Mountains',
             title: 'Magic Mountains',
-            meta: '60 x 90 cm · Acrylic (2026)',
-            description: '60 cm x 90 cm | Acrylic (2026). A work evoking the serenity of open landscapes, where color dissolves in soft transitions between sky and earth.'
+            meta: '60 x 90 cm · Acrylic',
+            description: '60 cm x 90 cm | Acrylic. A work evoking the serenity of open landscapes, where color dissolves in soft transitions between sky and earth.'
         }
     },
     flora: {
