@@ -125,8 +125,8 @@ const CATALOG_TRANSLATIONS = {
 const CATALOG_ITEMS = [
     {
         id: 'alma',
-        src: 'img/Alma 1.jpg',
-        images: ['img/Alma 1.jpg', 'img/Alma 2.jpg'],
+        src: 'img/Alma.png',
+        images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
         medium: 'acrilico',
         price: '$ 120.000',
         sold: false,

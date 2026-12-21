@@ -176,7 +176,7 @@ const TRANSLATIONS = {
 const ARTWORKS = {
     alma: {
         imgId: 'img-alma',
-        images: ['img/Alma 1.jpg', 'img/Alma 2.jpg'],
+        images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
         es: {
             cardTitle: 'Alma',
             title: 'Alma',
