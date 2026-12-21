@@ -291,6 +291,8 @@ let currentLang = 'es';
 let currentFilter = 'all';
 let visibleItems = [];
 let currentIndex = -1;
+let currentSlideImages = null;
+let currentSlideIndex = 0;
 
 function getPriceLabel(item) {
     if (item.sold) return CATALOG_TRANSLATIONS[currentLang].catalog.sold;
@@ -306,8 +308,17 @@ function showLightboxItem(index) {
     const info = item[currentLang];
     const dict = CATALOG_TRANSLATIONS[currentLang].catalog;
 
-    lightboxImg.src = item.src;
-    lightboxImg.alt = info.title;
+    if (Array.isArray(item.images) && item.images.length > 1) {
+        currentSlideImages = item.images;
+        currentSlideIndex = 0;
+        lightboxImg.src = currentSlideImages[0];
+        lightboxImg.alt = `${info.title} (1/${currentSlideImages.length})`;
+    } else {
+        currentSlideImages = null;
+        currentSlideIndex = 0;
+        lightboxImg.src = item.src;
+        lightboxImg.alt = info.title;
+    }
 
     lightboxCaption.textContent = '';
     const strong = document.createElement('strong');
@@ -317,7 +328,9 @@ function showLightboxItem(index) {
     lightboxCaption.appendChild(document.createTextNode(`${info.meta} · ${getPriceLabel(item)}`));
 
     if (lightboxCounter) {
-        lightboxCounter.textContent = `${currentIndex + 1} / ${visibleItems.length}`;
+        lightboxCounter.textContent = currentSlideImages
+            ? `1 / ${currentSlideImages.length}`
+            : `${currentIndex + 1} / ${visibleItems.length}`;
     }
 
     if (lightboxWhatsapp) {
@@ -340,6 +353,17 @@ function openLightbox(index) {
 
 function navigateLightbox(step) {
     if (!lightbox || !lightbox.classList.contains('open')) return;
+    if (currentSlideImages && currentSlideImages.length > 1) {
+        const nextSlide = currentSlideIndex + step;
+        if (nextSlide >= 0 && nextSlide < currentSlideImages.length) {
+            currentSlideIndex = nextSlide;
+            lightboxImg.src = currentSlideImages[currentSlideIndex];
+            if (lightboxCounter) {
+                lightboxCounter.textContent = `${currentSlideIndex + 1} / ${currentSlideImages.length}`;
+            }
+            return;
+        }
+    }
     showLightboxItem(currentIndex + step);
 }
 
@@ -405,6 +429,15 @@ function renderCatalog() {
         badge.className = `status-badge ${item.sold ? 'badge-sold' : 'badge-available'}`;
         badge.textContent = item.sold ? dict.sold : dict.available;
         imgWrap.appendChild(badge);
+
+        if (Array.isArray(item.images) && item.images.length > 1) {
+            const viewsBadge = document.createElement('span');
+            viewsBadge.className = 'views-badge';
+            viewsBadge.textContent = currentLang === 'en'
+                ? `${item.images.length} views`
+                : `${item.images.length} vistas`;
+            imgWrap.appendChild(viewsBadge);
+        }
 
         const body = document.createElement('div');
         body.className = 'catalog-card-body';
