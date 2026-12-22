@@ -315,14 +315,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Jardín secreto',
             title: 'Jardín secreto',
-            meta: 'Vendido',
-            description: 'Obra vendida. "Jardín secreto"'
+            meta: '',
+            description: '"Jardín secreto"'
         },
         en: {
             cardTitle: 'Secret Garden',
             title: 'Secret Garden',
-            meta: 'Sold',
-            description: 'Sold artwork. "Secret Garden"'
+            meta: '',
+            description: '"Secret Garden"'
         }
     },
     volcan: {
@@ -330,14 +330,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Volcán vista sur',
             title: 'Volcán vista sur',
-            meta: 'Vendido',
-            description: 'Obra vendida. "Volcán vista sur"'
+            meta: '',
+            description: '"Volcán vista sur"'
         },
         en: {
             cardTitle: 'Volcano South View',
             title: 'Volcano South View',
-            meta: 'Sold',
-            description: 'Sold artwork. "Volcano South View"'
+            meta: '',
+            description: '"Volcano South View"'
         }
     },
     refugio: {
@@ -345,14 +345,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Refugio en el sur',
             title: 'Refugio en el sur',
-            meta: 'Vendido',
-            description: 'Obra vendida. "Refugio en el sur"'
+            meta: '',
+            description: '"Refugio en el sur"'
         },
         en: {
             cardTitle: 'Refuge in the South',
             title: 'Refuge in the South',
-            meta: 'Sold',
-            description: 'Sold artwork. "Refuge in the South"'
+            meta: '',
+            description: '"Refuge in the South"'
         }
     },
     fungi: {
@@ -360,14 +360,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Reino fungi',
             title: 'Reino fungi',
-            meta: 'Vendido',
-            description: 'Obra vendida. "Reino fungi"'
+            meta: '',
+            description: '"Reino fungi"'
         },
         en: {
             cardTitle: 'Fungi Kingdom',
             title: 'Fungi Kingdom',
-            meta: 'Sold',
-            description: 'Sold artwork. "Fungi Kingdom"'
+            meta: '',
+            description: '"Fungi Kingdom"'
         }
     },
     peonias: {
@@ -375,14 +375,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Peonías',
             title: 'Peonías',
-            meta: 'Vendido',
-            description: 'Obra vendida. "Peonías"'
+            meta: '',
+            description: '"Peonías"'
         },
         en: {
             cardTitle: 'Peonies',
             title: 'Peonies',
-            meta: 'Sold',
-            description: 'Sold artwork. "Peonies"'
+            meta: '',
+            description: '"Peonies"'
         }
     },
     simultaneo: {
@@ -391,14 +391,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Simultáneo',
             title: 'Simultáneo',
-            meta: 'Vendido · 3 vistas',
-            description: 'Obra vendida. "Simultáneo" (3 vistas).'
+            meta: '3 vistas',
+            description: '"Simultáneo" (3 vistas).'
         },
         en: {
             cardTitle: 'Simultaneous',
             title: 'Simultaneous',
-            meta: 'Sold · 3 views',
-            description: 'Sold artwork. "Simultaneous" (3 views).'
+            meta: '3 views',
+            description: '"Simultaneous" (3 views).'
         }
     },
     villarrica: {
@@ -406,14 +406,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Latido del Villarrica',
             title: 'Latido del Villarrica',
-            meta: 'Vendido',
-            description: 'Obra vendida. "Latido del Villarrica"'
+            meta: '',
+            description: '"Latido del Villarrica"'
         },
         en: {
             cardTitle: 'Heartbeat of Villarrica',
             title: 'Heartbeat of Villarrica',
-            meta: 'Sold',
-            description: 'Sold artwork. "Heartbeat of Villarrica"'
+            meta: '',
+            description: '"Heartbeat of Villarrica"'
         }
     },
     colorespucon: {
@@ -421,14 +421,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Colores de Pucón',
             title: 'Colores de Pucón',
-            meta: '50 x 70 cm · Acrílico (Vendido)',
-            description: '50 cm x 70 cm | Acrílico. Obra vendida. "Colores de Pucón"'
+            meta: '50 x 70 cm · Acrílico',
+            description: '50 cm x 70 cm | Acrílico. "Colores de Pucón"'
         },
         en: {
             cardTitle: 'Colors of Pucón',
             title: 'Colors of Pucón',
-            meta: '50 x 70 cm · Acrylic (Sold)',
-            description: '50 cm x 70 cm | Acrylic. Sold artwork. "Colors of Pucón"'
+            meta: '50 x 70 cm · Acrylic',
+            description: '50 cm x 70 cm | Acrylic. "Colors of Pucón"'
         }
     },
     floressilvestres: {
@@ -436,14 +436,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Flores silvestres',
             title: 'Flores silvestres',
-            meta: '20 x 30 cm · Acuarela (Vendido)',
-            description: '20 cm x 30 cm | Acuarela. Obra vendida. "Flores silvestres"'
+            meta: '20 x 30 cm · Acuarela',
+            description: '20 cm x 30 cm | Acuarela. "Flores silvestres"'
         },
         en: {
             cardTitle: 'Wildflowers',
             title: 'Wildflowers',
-            meta: '20 x 30 cm · Watercolor (Sold)',
-            description: '20 cm x 30 cm | Watercolor. Sold artwork. "Wildflowers"'
+            meta: '20 x 30 cm · Watercolor',
+            description: '20 cm x 30 cm | Watercolor. "Wildflowers"'
         }
     },
     granero: {
@@ -466,14 +466,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Lilium',
             title: 'Lilium',
-            meta: '30 x 40 cm · Acuarela (Vendido)',
-            description: '30 cm x 40 cm | Acuarela. Obra vendida. "Lilium"'
+            meta: '30 x 40 cm · Acuarela',
+            description: '30 cm x 40 cm | Acuarela. "Lilium"'
         },
         en: {
             cardTitle: 'Lilium',
             title: 'Lilium',
-            meta: '30 x 40 cm · Watercolor (Sold)',
-            description: '30 cm x 40 cm | Watercolor. Sold artwork. "Lilium"'
+            meta: '30 x 40 cm · Watercolor',
+            description: '30 cm x 40 cm | Watercolor. "Lilium"'
         }
     },
     rehue: {
@@ -496,14 +496,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Magnolio',
             title: 'Magnolio',
-            meta: '30 x 25 cm · Acrílico y acuarela (Vendido)',
-            description: '30 cm x 25 cm | Acrílico y acuarela. Obra vendida. "Magnolio"'
+            meta: '30 x 25 cm · Acrílico y acuarela',
+            description: '30 cm x 25 cm | Acrílico y acuarela. "Magnolio"'
         },
         en: {
             cardTitle: 'Magnolia',
             title: 'Magnolia',
-            meta: '30 x 25 cm · Acrylic & watercolor (Sold)',
-            description: '30 cm x 25 cm | Acrylic & watercolor. Sold artwork. "Magnolia"'
+            meta: '30 x 25 cm · Acrylic & watercolor',
+            description: '30 cm x 25 cm | Acrylic & watercolor. "Magnolia"'
         }
     }
 };
