@@ -291,7 +291,7 @@ const CATALOG_ITEMS = [
         id: 'granero',
         src: 'img/Granero.png',
         medium: 'oleo',
-        price: '$ 60.000',
+        price: '$ 80.000',
         sold: false,
         es: { title: 'Granero', meta: '30 x 40 cm · Óleo sobre papel' },
         en: { title: 'Barn', meta: '30 x 40 cm · Oil on paper' }
