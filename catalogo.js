@@ -268,6 +268,60 @@ const CATALOG_ITEMS = [
         sold: true,
         es: { title: 'Latido del Villarrica', meta: 'Obra vendida' },
         en: { title: 'Heartbeat of Villarrica', meta: 'Sold artwork' }
+    },
+    {
+        id: 'colorespucon',
+        src: 'img/Colores de Pucon.jpg',
+        medium: 'acrilico',
+        price: null,
+        sold: true,
+        es: { title: 'Colores de Pucón', meta: '50 x 70 cm · Acrílico' },
+        en: { title: 'Colors of Pucón', meta: '50 x 70 cm · Acrylic' }
+    },
+    {
+        id: 'floressilvestres',
+        src: 'img/Flores silvestres.jpeg',
+        medium: 'acuarela',
+        price: null,
+        sold: true,
+        es: { title: 'Flores silvestres', meta: '20 x 30 cm · Acuarela' },
+        en: { title: 'Wildflowers', meta: '20 x 30 cm · Watercolor' }
+    },
+    {
+        id: 'granero',
+        src: 'img/Granero.png',
+        medium: 'oleo',
+        price: '$ 60.000',
+        sold: false,
+        es: { title: 'Granero', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Barn', meta: '30 x 40 cm · Oil on paper' }
+    },
+    {
+        id: 'lilium',
+        src: 'img/Lilium.jpeg',
+        medium: 'acuarela',
+        price: null,
+        sold: true,
+        es: { title: 'Lilium', meta: '30 x 40 cm · Acuarela' },
+        en: { title: 'Lilium', meta: '30 x 40 cm · Watercolor' }
+    },
+    {
+        id: 'rehue',
+        src: 'img/Rehue.jpg',
+        medium: 'acrilico',
+        price: '$ 120.000',
+        sold: false,
+        es: { title: 'Rehue', meta: '70 x 100 cm · Acrílico' },
+        en: { title: 'Rehue', meta: '70 x 100 cm · Acrylic' }
+    },
+    {
+        id: 'magnolio',
+        src: 'img/Magnolio.jpeg',
+        medium: 'acuarela',
+        price: null,
+        sold: true,
+        es: { title: 'Magnolio', meta: '30 x 25 cm · Acrílico y acuarela' },
+        en: { title: 'Magnolia', meta: '30 x 25 cm · Acrylic & watercolor' }
     }
 ];
 

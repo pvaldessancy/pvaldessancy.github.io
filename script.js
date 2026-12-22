@@ -415,6 +415,96 @@ const ARTWORKS = {
             meta: 'Sold',
             description: 'Sold artwork. "Heartbeat of Villarrica"'
         }
+    },
+    colorespucon: {
+        imgId: 'img-colores-pucon',
+        es: {
+            cardTitle: 'Colores de Pucón',
+            title: 'Colores de Pucón',
+            meta: '50 x 70 cm · Acrílico (Vendido)',
+            description: '50 cm x 70 cm | Acrílico. Obra vendida. "Colores de Pucón"'
+        },
+        en: {
+            cardTitle: 'Colors of Pucón',
+            title: 'Colors of Pucón',
+            meta: '50 x 70 cm · Acrylic (Sold)',
+            description: '50 cm x 70 cm | Acrylic. Sold artwork. "Colors of Pucón"'
+        }
+    },
+    floressilvestres: {
+        imgId: 'img-flores-silvestres',
+        es: {
+            cardTitle: 'Flores silvestres',
+            title: 'Flores silvestres',
+            meta: '20 x 30 cm · Acuarela (Vendido)',
+            description: '20 cm x 30 cm | Acuarela. Obra vendida. "Flores silvestres"'
+        },
+        en: {
+            cardTitle: 'Wildflowers',
+            title: 'Wildflowers',
+            meta: '20 x 30 cm · Watercolor (Sold)',
+            description: '20 cm x 30 cm | Watercolor. Sold artwork. "Wildflowers"'
+        }
+    },
+    granero: {
+        imgId: 'img-granero',
+        es: {
+            cardTitle: 'Granero',
+            title: 'Granero',
+            meta: '30 x 40 cm · Óleo sobre papel',
+            description: '30 cm x 40 cm | Óleo sobre papel. "Granero"'
+        },
+        en: {
+            cardTitle: 'Barn',
+            title: 'Barn',
+            meta: '30 x 40 cm · Oil on paper',
+            description: '30 cm x 40 cm | Oil on paper. "Barn"'
+        }
+    },
+    lilium: {
+        imgId: 'img-lilium',
+        es: {
+            cardTitle: 'Lilium',
+            title: 'Lilium',
+            meta: '30 x 40 cm · Acuarela (Vendido)',
+            description: '30 cm x 40 cm | Acuarela. Obra vendida. "Lilium"'
+        },
+        en: {
+            cardTitle: 'Lilium',
+            title: 'Lilium',
+            meta: '30 x 40 cm · Watercolor (Sold)',
+            description: '30 cm x 40 cm | Watercolor. Sold artwork. "Lilium"'
+        }
+    },
+    rehue: {
+        imgId: 'img-rehue',
+        es: {
+            cardTitle: 'Rehue',
+            title: 'Rehue',
+            meta: '70 x 100 cm · Acrílico',
+            description: '70 cm x 100 cm | Acrílico. "Rehue"'
+        },
+        en: {
+            cardTitle: 'Rehue',
+            title: 'Rehue',
+            meta: '70 x 100 cm · Acrylic',
+            description: '70 cm x 100 cm | Acrylic. "Rehue"'
+        }
+    },
+    magnolio: {
+        imgId: 'img-magnolio',
+        es: {
+            cardTitle: 'Magnolio',
+            title: 'Magnolio',
+            meta: '30 x 25 cm · Acrílico y acuarela (Vendido)',
+            description: '30 cm x 25 cm | Acrílico y acuarela. Obra vendida. "Magnolio"'
+        },
+        en: {
+            cardTitle: 'Magnolia',
+            title: 'Magnolia',
+            meta: '30 x 25 cm · Acrylic & watercolor (Sold)',
+            description: '30 cm x 25 cm | Acrylic & watercolor. Sold artwork. "Magnolia"'
+        }
     }
 };
 
