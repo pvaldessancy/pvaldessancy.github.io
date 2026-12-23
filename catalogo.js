@@ -128,7 +128,7 @@ const CATALOG_ITEMS = [
         src: 'img/Alma.png',
         images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
         medium: 'acrilico',
-        price: '$ 120.000',
+        price: '$ 180.000',
         sold: false,
         es: { title: 'Alma', meta: '50 x 70 cm · Acrílico técnica mixta' },
         en: { title: 'Alma', meta: '50 x 70 cm · Mixed media acrylic' }
@@ -173,7 +173,7 @@ const CATALOG_ITEMS = [
         id: 'mallolafquen',
         src: 'img/Lago II.jpg',
         medium: 'acrilico',
-        price: '$ 250.000',
+        price: '$ 350.000',
         sold: false,
         es: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrílico' },
         en: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrylic' }
@@ -182,7 +182,7 @@ const CATALOG_ITEMS = [
         id: 'danza',
         src: 'img/Danza de las flores.png',
         medium: 'acuarela',
-        price: '$ 120.000',
+        price: '$ 160.000',
         sold: false,
         es: { title: 'Danza de las flores', meta: '61 x 91 cm · Acuarela' },
         en: { title: 'Dance of the Flowers', meta: '61 x 91 cm · Watercolor' }
@@ -191,7 +191,7 @@ const CATALOG_ITEMS = [
         id: 'rododendros',
         src: 'img/Rododendros.jpg',
         medium: 'acuarela',
-        price: '$ 120.000',
+        price: '$ 160.000',
         sold: false,
         es: { title: 'Rododendros', meta: '61 x 91 cm · Acuarela' },
         en: { title: 'Rhododendrons', meta: '61 x 91 cm · Watercolor' }
@@ -200,7 +200,7 @@ const CATALOG_ITEMS = [
         id: 'memorias',
         src: 'img/Memorias del bosque.png',
         medium: 'acuarela',
-        price: '$ 120.000',
+        price: '$ 160.000',
         sold: false,
         es: { title: 'Memorias del bosque', meta: '61 x 91 cm · Acuarela' },
         en: { title: 'Memories of the Forest', meta: '61 x 91 cm · Watercolor' }
