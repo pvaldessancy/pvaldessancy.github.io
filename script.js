@@ -1,5 +1,11 @@
 const WHATSAPP_NUMBER = '56944933271';
 
+function trackEvent(eventName, params = {}) {
+    if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params);
+    }
+}
+
 // Bilingual dictionary (Spanish / English)
 const TRANSLATIONS = {
     es: {
@@ -652,6 +658,7 @@ function updateFilterCounts() {
 filterButtons.forEach(btn => {
     btn.addEventListener('click', () => {
         const filter = btn.dataset.filter;
+        trackEvent('filtrar_galeria', { filtro: filter, pagina: 'portafolio' });
         filterButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
 
@@ -728,6 +735,8 @@ function showLightboxItem(index) {
         const message = encodeURIComponent(TRANSLATIONS[currentLang].lightbox.inquireMsg(data.title));
         lightboxWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
     }
+
+    trackEvent('ver_obra', { obra_titulo: data.title, pagina: 'portafolio' });
 }
 
 function openLightbox(imgId) {
@@ -862,7 +871,14 @@ function setLanguage(lang) {
 
 langButtons.forEach(btn => {
     btn.addEventListener('click', () => {
+        trackEvent('cambio_idioma', { idioma: btn.dataset.lang, pagina: 'portafolio' });
         setLanguage(btn.dataset.lang);
+    });
+});
+
+document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+    link.addEventListener('click', () => {
+        trackEvent('click_whatsapp', { origen: link.id || 'enlace', pagina: 'portafolio' });
     });
 });
 

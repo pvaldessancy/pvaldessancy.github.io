@@ -1,6 +1,12 @@
 const WHATSAPP_NUMBER = '56944933271';
 const CLP_PER_USD = 950; // Referencia aproximada para mostrar precios en USD
 
+function trackEvent(eventName, params = {}) {
+    if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params);
+    }
+}
+
 const CATALOG_TRANSLATIONS = {
     es: {
         meta: {
@@ -407,6 +413,8 @@ function showLightboxItem(index) {
             lightboxWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
         }
     }
+
+    trackEvent('ver_obra', { obra_titulo: info.title, pagina: 'catalogo' });
 }
 
 function openLightbox(index) {
@@ -544,6 +552,9 @@ function renderCatalog() {
             const msg = encodeURIComponent(dict.buyMsg(info.title, priceLabel));
             btn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
             btn.textContent = dict.buyBtn;
+            btn.addEventListener('click', () => {
+                trackEvent('click_whatsapp', { origen: 'comprar_catalogo', obra_titulo: info.title, pagina: 'catalogo' });
+            });
             footer.appendChild(priceWrap);
             footer.appendChild(btn);
         }
@@ -581,6 +592,7 @@ function updateFilterCounts() {
 filterButtons.forEach(btn => {
     btn.addEventListener('click', () => {
         currentFilter = btn.dataset.filter;
+        trackEvent('filtrar_galeria', { filtro: currentFilter, pagina: 'catalogo' });
         filterButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         renderCatalog();
@@ -640,7 +652,16 @@ function setLanguage(lang) {
 }
 
 langButtons.forEach(btn => {
-    btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    btn.addEventListener('click', () => {
+        trackEvent('cambio_idioma', { idioma: btn.dataset.lang, pagina: 'catalogo' });
+        setLanguage(btn.dataset.lang);
+    });
+});
+
+document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+    link.addEventListener('click', () => {
+        trackEvent('click_whatsapp', { origen: link.id || 'enlace', pagina: 'catalogo' });
+    });
 });
 
 (function initLanguage() {
