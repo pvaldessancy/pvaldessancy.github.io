@@ -123,33 +123,16 @@ const CATALOG_TRANSLATIONS = {
 };
 
 const CATALOG_ITEMS = [
+    // --- Disponibles (3 filas x 3 columnas, ordenadas por color y temática) ---
+    // Fila 1: Lagos, horizontes y atmósferas
     {
-        id: 'alma',
-        src: 'img/Alma.png',
-        images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
+        id: 'mallolafquen',
+        src: 'img/Lago II.jpg',
         medium: 'acrilico',
-        price: '$ 150.000',
+        price: '$ 350.000',
         sold: false,
-        es: { title: 'Alma', meta: '70 x 100 cm · Acrílico técnica mixta' },
-        en: { title: 'Alma', meta: '70 x 100 cm · Mixed media acrylic' }
-    },
-    {
-        id: 'umbral',
-        src: 'img/Umbral de Luz.png',
-        medium: 'acrilico',
-        price: null,
-        sold: true,
-        es: { title: 'Umbral de luz', meta: '50 x 120 cm · Acrílico' },
-        en: { title: 'Threshold of Light', meta: '50 x 120 cm · Acrylic' }
-    },
-    {
-        id: 'contemplacion',
-        src: 'img/Contemplacion.png',
-        medium: 'acrilico',
-        price: '$ 180.000',
-        sold: false,
-        es: { title: 'Contemplación', meta: '70 x 100 cm · Acrílico' },
-        en: { title: 'Contemplation', meta: '70 x 100 cm · Acrylic' }
+        es: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrílico' },
+        en: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrylic' }
     },
     {
         id: 'magic',
@@ -161,23 +144,44 @@ const CATALOG_ITEMS = [
         en: { title: 'Magic Mountains', meta: '60 x 90 cm · Acrylic' }
     },
     {
-        id: 'flora',
-        src: 'img/Flora y fauna en acuarela.png',
-        medium: 'acuarela',
-        price: null,
-        sold: true,
-        es: { title: 'Fauna en acuarela', meta: '25 x 25 cm · Acuarela' },
-        en: { title: 'Watercolor Fauna', meta: '25 x 25 cm · Watercolor' }
+        id: 'alma',
+        src: 'img/Alma.png',
+        images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
+        medium: 'acrilico',
+        price: '$ 150.000',
+        sold: false,
+        es: { title: 'Alma', meta: '70 x 100 cm · Acrílico técnica mixta' },
+        en: { title: 'Alma', meta: '70 x 100 cm · Mixed media acrylic' }
+    },
+    // Fila 2: Presencia, identidad y paisaje rural
+    {
+        id: 'contemplacion',
+        src: 'img/Contemplacion.png',
+        medium: 'acrilico',
+        price: '$ 180.000',
+        sold: false,
+        es: { title: 'Contemplación', meta: '70 x 100 cm · Acrílico' },
+        en: { title: 'Contemplation', meta: '70 x 100 cm · Acrylic' }
     },
     {
-        id: 'mallolafquen',
-        src: 'img/Lago II.jpg',
+        id: 'rehue',
+        src: 'img/Rehue.jpg',
         medium: 'acrilico',
-        price: '$ 350.000',
+        price: '$ 180.000',
         sold: false,
-        es: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrílico' },
-        en: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrylic' }
+        es: { title: 'Rehue', meta: '70 x 100 cm · Acrílico' },
+        en: { title: 'Rehue', meta: '70 x 100 cm · Acrylic' }
     },
+    {
+        id: 'granero',
+        src: 'img/Granero.png',
+        medium: 'oleo',
+        price: '$ 90.000',
+        sold: false,
+        es: { title: 'Granero', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Barn', meta: '30 x 40 cm · Oil on paper' }
+    },
+    // Fila 3: Botánica y bosque en acuarela
     {
         id: 'danza',
         src: 'img/Danza de las flores.png',
@@ -205,14 +209,17 @@ const CATALOG_ITEMS = [
         es: { title: 'Memorias del bosque', meta: '61 x 91 cm · Acuarela' },
         en: { title: 'Memories of the Forest', meta: '61 x 91 cm · Watercolor' }
     },
+
+    // --- Vendidas (ordenadas por color y temática) ---
+    // Luz, volcán y montaña
     {
-        id: 'jardin',
-        src: 'img/Jardin secreto.jpg',
-        medium: 'vendida',
+        id: 'umbral',
+        src: 'img/Umbral de Luz.png',
+        medium: 'acrilico',
         price: null,
         sold: true,
-        es: { title: 'Jardín secreto', meta: 'Obra vendida' },
-        en: { title: 'Secret Garden', meta: 'Sold artwork' }
+        es: { title: 'Umbral de luz', meta: '50 x 120 cm · Acrílico' },
+        en: { title: 'Threshold of Light', meta: '50 x 120 cm · Acrylic' }
     },
     {
         id: 'volcan',
@@ -224,6 +231,25 @@ const CATALOG_ITEMS = [
         en: { title: 'Volcano South View', meta: 'Sold artwork' }
     },
     {
+        id: 'villarrica',
+        src: 'img/Latido del Villarrica.jpg',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Latido del Villarrica', meta: 'Obra vendida' },
+        en: { title: 'Heartbeat of Villarrica', meta: 'Sold artwork' }
+    },
+    // Sur, color y contraste
+    {
+        id: 'colorespucon',
+        src: 'img/Colores de Pucon.jpg',
+        medium: 'acrilico',
+        price: null,
+        sold: true,
+        es: { title: 'Colores de Pucón', meta: '50 x 70 cm · Acrílico' },
+        en: { title: 'Colors of Pucón', meta: '50 x 70 cm · Acrylic' }
+    },
+    {
         id: 'refugio',
         src: 'img/Refugio en el sur.png',
         medium: 'vendida',
@@ -231,24 +257,6 @@ const CATALOG_ITEMS = [
         sold: true,
         es: { title: 'Refugio en el sur', meta: 'Obra vendida' },
         en: { title: 'Refuge in the South', meta: 'Sold artwork' }
-    },
-    {
-        id: 'fungi',
-        src: 'img/Reino fungi.png',
-        medium: 'vendida',
-        price: null,
-        sold: true,
-        es: { title: 'Reino fungi', meta: 'Obra vendida' },
-        en: { title: 'Fungi Kingdom', meta: 'Sold artwork' }
-    },
-    {
-        id: 'peonias',
-        src: 'img/Peonias.png',
-        medium: 'vendida',
-        price: null,
-        sold: true,
-        es: { title: 'Peonías', meta: 'Obra vendida' },
-        en: { title: 'Peonies', meta: 'Sold artwork' }
     },
     {
         id: 'simultaneo',
@@ -260,41 +268,24 @@ const CATALOG_ITEMS = [
         es: { title: 'Simultáneo', meta: 'Obra vendida · 3 vistas' },
         en: { title: 'Simultaneous', meta: 'Sold artwork · 3 views' }
     },
+    // Flores y botánica delicada
     {
-        id: 'villarrica',
-        src: 'img/Latido del Villarrica.jpg',
+        id: 'peonias',
+        src: 'img/Peonias.png',
         medium: 'vendida',
         price: null,
         sold: true,
-        es: { title: 'Latido del Villarrica', meta: 'Obra vendida' },
-        en: { title: 'Heartbeat of Villarrica', meta: 'Sold artwork' }
+        es: { title: 'Peonías', meta: 'Obra vendida' },
+        en: { title: 'Peonies', meta: 'Sold artwork' }
     },
     {
-        id: 'colorespucon',
-        src: 'img/Colores de Pucon.jpg',
-        medium: 'acrilico',
-        price: null,
-        sold: true,
-        es: { title: 'Colores de Pucón', meta: '50 x 70 cm · Acrílico' },
-        en: { title: 'Colors of Pucón', meta: '50 x 70 cm · Acrylic' }
-    },
-    {
-        id: 'floressilvestres',
-        src: 'img/Flores silvestres.jpeg',
+        id: 'magnolio',
+        src: 'img/Magnolio.jpeg',
         medium: 'acuarela',
         price: null,
         sold: true,
-        es: { title: 'Flores silvestres', meta: '20 x 30 cm · Acuarela' },
-        en: { title: 'Wildflowers', meta: '20 x 30 cm · Watercolor' }
-    },
-    {
-        id: 'granero',
-        src: 'img/Granero.png',
-        medium: 'oleo',
-        price: '$ 90.000',
-        sold: false,
-        es: { title: 'Granero', meta: '30 x 40 cm · Óleo sobre papel' },
-        en: { title: 'Barn', meta: '30 x 40 cm · Oil on paper' }
+        es: { title: 'Magnolio', meta: '30 x 25 cm · Acrílico y acuarela' },
+        en: { title: 'Magnolia', meta: '30 x 25 cm · Acrylic & watercolor' }
     },
     {
         id: 'lilium',
@@ -305,23 +296,43 @@ const CATALOG_ITEMS = [
         es: { title: 'Lilium', meta: '30 x 40 cm · Acuarela' },
         en: { title: 'Lilium', meta: '30 x 40 cm · Watercolor' }
     },
+    // Naturaleza silvestre, bosque y fauna
     {
-        id: 'rehue',
-        src: 'img/Rehue.jpg',
-        medium: 'acrilico',
-        price: '$ 180.000',
-        sold: false,
-        es: { title: 'Rehue', meta: '70 x 100 cm · Acrílico' },
-        en: { title: 'Rehue', meta: '70 x 100 cm · Acrylic' }
-    },
-    {
-        id: 'magnolio',
-        src: 'img/Magnolio.jpeg',
+        id: 'floressilvestres',
+        src: 'img/Flores silvestres.jpeg',
         medium: 'acuarela',
         price: null,
         sold: true,
-        es: { title: 'Magnolio', meta: '30 x 25 cm · Acrílico y acuarela' },
-        en: { title: 'Magnolia', meta: '30 x 25 cm · Acrylic & watercolor' }
+        es: { title: 'Flores silvestres', meta: '20 x 30 cm · Acuarela' },
+        en: { title: 'Wildflowers', meta: '20 x 30 cm · Watercolor' }
+    },
+    {
+        id: 'fungi',
+        src: 'img/Reino fungi.png',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Reino fungi', meta: 'Obra vendida' },
+        en: { title: 'Fungi Kingdom', meta: 'Sold artwork' }
+    },
+    {
+        id: 'flora',
+        src: 'img/Flora y fauna en acuarela.png',
+        medium: 'acuarela',
+        price: null,
+        sold: true,
+        es: { title: 'Fauna en acuarela', meta: '25 x 25 cm · Acuarela' },
+        en: { title: 'Watercolor Fauna', meta: '25 x 25 cm · Watercolor' }
+    },
+    // Cierre botánico
+    {
+        id: 'jardin',
+        src: 'img/Jardin secreto.jpg',
+        medium: 'vendida',
+        price: null,
+        sold: true,
+        es: { title: 'Jardín secreto', meta: 'Obra vendida' },
+        en: { title: 'Secret Garden', meta: 'Sold artwork' }
     }
 ];
 
