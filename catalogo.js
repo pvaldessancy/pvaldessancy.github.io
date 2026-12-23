@@ -139,8 +139,8 @@ const CATALOG_ITEMS = [
         medium: 'acrilico',
         price: null,
         sold: true,
-        es: { title: 'Umbral de luz', meta: '50 x 120 cm · Acrílico (2025)' },
-        en: { title: 'Threshold of Light', meta: '50 x 120 cm · Acrylic (2025)' }
+        es: { title: 'Umbral de luz', meta: '50 x 120 cm · Acrílico' },
+        en: { title: 'Threshold of Light', meta: '50 x 120 cm · Acrylic' }
     },
     {
         id: 'contemplacion',
@@ -148,8 +148,8 @@ const CATALOG_ITEMS = [
         medium: 'acrilico',
         price: '$ 180.000',
         sold: false,
-        es: { title: 'Contemplación', meta: '70 x 100 cm · Acrílico (2026)' },
-        en: { title: 'Contemplation', meta: '70 x 100 cm · Acrylic (2026)' }
+        es: { title: 'Contemplación', meta: '70 x 100 cm · Acrílico' },
+        en: { title: 'Contemplation', meta: '70 x 100 cm · Acrylic' }
     },
     {
         id: 'magic',
@@ -157,8 +157,8 @@ const CATALOG_ITEMS = [
         medium: 'acrilico',
         price: '$ 120.000',
         sold: false,
-        es: { title: 'Magic Mountains', meta: '60 x 90 cm · Acrílico (2026)' },
-        en: { title: 'Magic Mountains', meta: '60 x 90 cm · Acrylic (2026)' }
+        es: { title: 'Magic Mountains', meta: '60 x 90 cm · Acrílico' },
+        en: { title: 'Magic Mountains', meta: '60 x 90 cm · Acrylic' }
     },
     {
         id: 'flora',
