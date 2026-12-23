@@ -134,6 +134,7 @@ const CATALOG_ITEMS = [
     {
         id: 'mallolafquen',
         src: 'img/Lago II.jpg',
+        images: ['img/Lago II.jpg', 'img/Lago II lateral.jpeg'],
         medium: 'acrilico',
         price: '$ 350.000',
         sold: false,

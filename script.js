@@ -258,6 +258,7 @@ const ARTWORKS = {
     },
     mallolafquen: {
         imgId: 'img-lago-ii',
+        images: ['img/Lago II.jpg', 'img/Lago II lateral.jpeg'],
         es: {
             cardTitle: 'Mallolafquén',
             title: 'Mallolafquén',
