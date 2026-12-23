@@ -128,10 +128,10 @@ const CATALOG_ITEMS = [
         src: 'img/Alma.png',
         images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
         medium: 'acrilico',
-        price: '$ 180.000',
+        price: '$ 150.000',
         sold: false,
-        es: { title: 'Alma', meta: '50 x 70 cm · Acrílico técnica mixta' },
-        en: { title: 'Alma', meta: '50 x 70 cm · Mixed media acrylic' }
+        es: { title: 'Alma', meta: '70 x 100 cm · Acrílico técnica mixta' },
+        en: { title: 'Alma', meta: '70 x 100 cm · Mixed media acrylic' }
     },
     {
         id: 'umbral',
@@ -146,7 +146,7 @@ const CATALOG_ITEMS = [
         id: 'contemplacion',
         src: 'img/Contemplacion.png',
         medium: 'acrilico',
-        price: '$ 150.000',
+        price: '$ 180.000',
         sold: false,
         es: { title: 'Contemplación', meta: '70 x 100 cm · Acrílico (2026)' },
         en: { title: 'Contemplation', meta: '70 x 100 cm · Acrylic (2026)' }
