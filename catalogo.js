@@ -173,7 +173,7 @@ const CATALOG_ITEMS = [
         id: 'mallolafquen',
         src: 'img/Lago II.jpg',
         medium: 'acrilico',
-        price: '$ 200.000',
+        price: '$ 250.000',
         sold: false,
         es: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrílico' },
         en: { title: 'Mallolafquén', meta: '100 x 130 cm · Acrylic' }
@@ -291,7 +291,7 @@ const CATALOG_ITEMS = [
         id: 'granero',
         src: 'img/Granero.png',
         medium: 'oleo',
-        price: '$ 80.000',
+        price: '$ 90.000',
         sold: false,
         es: { title: 'Granero', meta: '30 x 40 cm · Óleo sobre papel' },
         en: { title: 'Barn', meta: '30 x 40 cm · Oil on paper' }
@@ -309,7 +309,7 @@ const CATALOG_ITEMS = [
         id: 'rehue',
         src: 'img/Rehue.jpg',
         medium: 'acrilico',
-        price: '$ 120.000',
+        price: '$ 180.000',
         sold: false,
         es: { title: 'Rehue', meta: '70 x 100 cm · Acrílico' },
         en: { title: 'Rehue', meta: '70 x 100 cm · Acrylic' }
