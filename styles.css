@@ -1282,6 +1282,89 @@ body[data-lang="en"] [data-lang-only="es"] {
     }
 }
 
+/* Training & Workshops (within Experience) */
+.training-section {
+    max-width: 1000px;
+    margin: 4rem auto 0;
+}
+
+.training-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+}
+
+.training-header h3 {
+    font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+    color: var(--primary-color);
+    font-weight: 400;
+}
+
+.training-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.training-card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-soft);
+    border-top: 2px solid var(--accent-color);
+    border-radius: var(--radius-sm);
+    padding: 1.75rem 1.6rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.training-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.training-year {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 1.1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-soft);
+    width: 100%;
+}
+
+.training-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+}
+
+.training-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.training-list strong {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    line-height: 1.35;
+}
+
+.training-list span {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    line-height: 1.45;
+}
+
+@media screen and (max-width: 900px) {
+    .training-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Catalog Page */
 .brand-link {
     color: inherit;

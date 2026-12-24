@@ -70,6 +70,14 @@ const TRANSLATIONS = {
             t3Title: 'Comunidad y Arte Abstracto Pucón (2024 - Presente)',
             t3P1: 'En 2024, radicada en Pucón, participé en el taller de arte abstracto para adultos de la Casa de la Cultura, colaborando como voluntaria en el mismo espacio el 2025. Ese año me integré como socia a la Agrupación de artistas visuales "Arte Abstracto Pucón".'
         },
+        training: {
+            eyebrow: 'Formación continua',
+            title: 'Cursos y Talleres',
+            y2026Label: '2026 · Mayo a diciembre',
+            y2026List: '<li><strong>Aspectos Técnicos del Dibujo</strong><span>Universidad de La Frontera, Pucón, Chile</span></li><li><strong>Curso de Acuarela</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Naturaleza de las Flores</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Ilustración y Narración Gráfica</strong><span>Acuarela botánica y fauna · Biblioteca Municipal Mariano Latorre, Pucón</span></li>',
+            y2025List: '<li><strong>Taller de Arte Abstracto</strong><span>Casa de la Cultura, Pucón, Chile</span></li><li><strong>Clínica de Pintura y Dibujo de Figura Humana</strong><span>Universidad de La Frontera, Pucón, Chile</span></li>',
+            y2024List: '<li><strong>Taller de Arte Abstracto</strong><span>Casa de la Cultura, Pucón, Chile</span></li>'
+        },
         awards: {
             eyebrow: 'Hitos',
             title: 'Premiaciones y Reconocimientos',
@@ -153,6 +161,14 @@ const TRANSLATIONS = {
             t2P2: 'I also build stretched canvases and custom frames, a family craft that I continually refine.',
             t3Title: 'Community & Arte Abstracto Pucón (2024 - Present)',
             t3P1: 'In 2024, based in Pucón, I joined the adult abstract art workshop at the Casa de la Cultura, volunteering in the same space in 2025. That year I became a member of the visual artists collective "Arte Abstracto Pucón".'
+        },
+        training: {
+            eyebrow: 'Continuing education',
+            title: 'Courses & Workshops',
+            y2026Label: '2026 · May to December',
+            y2026List: '<li><strong>Technical Aspects of Drawing</strong><span>Universidad de La Frontera, Pucón, Chile</span></li><li><strong>Watercolor Course</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Nature of Flowers</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Illustration & Visual Storytelling</strong><span>Botanical & wildlife watercolor · Biblioteca Municipal Mariano Latorre, Pucón</span></li>',
+            y2025List: '<li><strong>Abstract Art Workshop</strong><span>Casa de la Cultura, Pucón, Chile</span></li><li><strong>Painting & Figure Drawing Clinic</strong><span>Universidad de La Frontera, Pucón, Chile</span></li>',
+            y2024List: '<li><strong>Abstract Art Workshop</strong><span>Casa de la Cultura, Pucón, Chile</span></li>'
         },
         awards: {
             eyebrow: 'Milestones',
