@@ -33,6 +33,7 @@ const CATALOG_TRANSLATIONS = {
             disponible: 'Disponibles',
             acrilico: 'Acrílico',
             acuarela: 'Acuarela',
+            oleo: 'Óleo',
             sold: 'Vendido',
             available: 'Disponible',
             buyBtn: 'Comprar por WhatsApp',
@@ -92,6 +93,7 @@ const CATALOG_TRANSLATIONS = {
             disponible: 'Available',
             acrilico: 'Acrylic',
             acuarela: 'Watercolor',
+            oleo: 'Oil',
             sold: 'Sold',
             available: 'Available',
             buyBtn: 'Buy via WhatsApp',
@@ -335,11 +337,11 @@ const CATALOG_ITEMS = [
     {
         id: 'jardin',
         src: 'img/Jardin secreto.jpg',
-        medium: 'vendida',
+        medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Jardín secreto', meta: 'Obra vendida' },
-        en: { title: 'Secret Garden', meta: 'Sold artwork' }
+        es: { title: 'Jardín secreto', meta: '30 x 40 cm · Óleo' },
+        en: { title: 'Secret Garden', meta: '30 x 40 cm · Oil' }
     }
 ];
 
@@ -580,6 +582,7 @@ function updateFilterCounts() {
     const disp = CATALOG_ITEMS.filter(i => !i.sold).length;
     const acri = CATALOG_ITEMS.filter(i => i.medium === 'acrilico').length;
     const acua = CATALOG_ITEMS.filter(i => i.medium === 'acuarela').length;
+    const oleo = CATALOG_ITEMS.filter(i => i.medium === 'oleo').length;
 
     filterButtons.forEach(btn => {
         const f = btn.dataset.filter;
@@ -587,6 +590,7 @@ function updateFilterCounts() {
         if (f === 'disponible') btn.textContent = `${dict.disponible} (${disp})`;
         if (f === 'acrilico') btn.textContent = `${dict.acrilico} (${acri})`;
         if (f === 'acuarela') btn.textContent = `${dict.acuarela} (${acua})`;
+        if (f === 'oleo') btn.textContent = `${dict.oleo} (${oleo})`;
     });
 }
 

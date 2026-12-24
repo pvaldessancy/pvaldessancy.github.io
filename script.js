@@ -50,7 +50,8 @@ const TRANSLATIONS = {
             viewAriaPrefix: 'Ver obra',
             all: 'Todas',
             acrilico: 'Acrílico',
-            acuarela: 'Acuarela'
+            acuarela: 'Acuarela',
+            oleo: 'Óleo'
         },
         lightbox: {
             close: 'Cerrar',
@@ -142,7 +143,8 @@ const TRANSLATIONS = {
             viewAriaPrefix: 'View artwork',
             all: 'All',
             acrilico: 'Acrylic',
-            acuarela: 'Watercolor'
+            acuarela: 'Watercolor',
+            oleo: 'Oil'
         },
         lightbox: {
             close: 'Close',
@@ -663,12 +665,14 @@ function updateFilterCounts() {
     const total = portfolioItems.length;
     const acrilico = portfolioItems.filter(item => item.dataset.medium === 'acrilico').length;
     const acuarela = portfolioItems.filter(item => item.dataset.medium === 'acuarela').length;
+    const oleo = portfolioItems.filter(item => item.dataset.medium === 'oleo').length;
 
     filterButtons.forEach(btn => {
         const filter = btn.dataset.filter;
         if (filter === 'all') btn.textContent = `${dict.all} (${total})`;
         if (filter === 'acrilico') btn.textContent = `${dict.acrilico} (${acrilico})`;
         if (filter === 'acuarela') btn.textContent = `${dict.acuarela} (${acuarela})`;
+        if (filter === 'oleo') btn.textContent = `${dict.oleo} (${oleo})`;
     });
 }
 
