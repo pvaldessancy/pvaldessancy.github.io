@@ -52,6 +52,18 @@
     <title>Paula Valdés Sancy | Artista Visual · Fine Art Artist</title>
 
     <!-- Google tag (gtag.js) -->
+    <script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                if (params.get('notrack') === '1') localStorage.setItem('ga_notrack', '1');
+                if (params.get('notrack') === '0') localStorage.removeItem('ga_notrack');
+                if (localStorage.getItem('ga_notrack') === '1') {
+                    window['ga-disable-G-CBQPKWFXQF'] = true;
+                }
+            } catch (e) {}
+        })();
+    </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CBQPKWFXQF"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
