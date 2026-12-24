@@ -441,6 +441,21 @@ const ARTWORKS = {
             description: '30 cm x 40 cm | Oil on paper. "Heartbeat of Villarrica"'
         }
     },
+    volcanprimavera: {
+        imgId: 'img-volcan-primavera',
+        es: {
+            cardTitle: 'Volcán Villarrica en primavera',
+            title: 'Volcán Villarrica en primavera',
+            meta: '30 x 40 cm · Óleo sobre papel',
+            description: '30 cm x 40 cm | Óleo sobre papel. "Volcán Villarrica en primavera"'
+        },
+        en: {
+            cardTitle: 'Villarrica Volcano in Spring',
+            title: 'Villarrica Volcano in Spring',
+            meta: '30 x 40 cm · Oil on paper',
+            description: '30 cm x 40 cm | Oil on paper. "Villarrica Volcano in Spring"'
+        }
+    },
     colorespucon: {
         imgId: 'img-colores-pucon',
         es: {
