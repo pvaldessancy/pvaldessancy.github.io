@@ -69,7 +69,9 @@
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-CBQPKWFXQF');
+        gtag('config', 'G-CBQPKWFXQF', {
+            page_location: window.location.href.replace(/\/index\.html(\?|#|$)/, '/$1')
+        });
     </script>
 
     <!-- Google Fonts -->
