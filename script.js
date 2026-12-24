@@ -340,14 +340,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Jardín secreto',
             title: 'Jardín secreto',
-            meta: '',
-            description: '"Jardín secreto"'
+            meta: '30 x 40 cm · Óleo sobre papel',
+            description: '30 cm x 40 cm | Óleo sobre papel. "Jardín secreto"'
         },
         en: {
             cardTitle: 'Secret Garden',
             title: 'Secret Garden',
-            meta: '',
-            description: '"Secret Garden"'
+            meta: '30 x 40 cm · Oil on paper',
+            description: '30 cm x 40 cm | Oil on paper. "Secret Garden"'
         }
     },
     volcan: {
@@ -355,14 +355,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Volcán vista sur',
             title: 'Volcán vista sur',
-            meta: 'Óleo sobre papel',
-            description: 'Óleo sobre papel. "Volcán vista sur"'
+            meta: '30 x 40 cm · Óleo sobre papel',
+            description: '30 cm x 40 cm | Óleo sobre papel. "Volcán vista sur"'
         },
         en: {
             cardTitle: 'Volcano South View',
             title: 'Volcano South View',
-            meta: 'Oil on paper',
-            description: 'Oil on paper. "Volcano South View"'
+            meta: '30 x 40 cm · Oil on paper',
+            description: '30 cm x 40 cm | Oil on paper. "Volcano South View"'
         }
     },
     refugio: {
@@ -416,14 +416,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Simultáneo',
             title: 'Simultáneo',
-            meta: 'Acrílico · 3 vistas',
-            description: 'Acrílico. "Simultáneo" (3 vistas).'
+            meta: '100 x 100 cm · Acrílico · 3 vistas',
+            description: '100 cm x 100 cm | Acrílico. "Simultáneo" (3 vistas).'
         },
         en: {
             cardTitle: 'Simultaneous',
             title: 'Simultaneous',
-            meta: 'Acrylic · 3 views',
-            description: 'Acrylic. "Simultaneous" (3 views).'
+            meta: '100 x 100 cm · Acrylic · 3 views',
+            description: '100 cm x 100 cm | Acrylic. "Simultaneous" (3 views).'
         }
     },
     villarrica: {
@@ -431,14 +431,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Latido del Villarrica',
             title: 'Latido del Villarrica',
-            meta: 'Óleo sobre papel',
-            description: 'Óleo sobre papel. "Latido del Villarrica"'
+            meta: '30 x 40 cm · Óleo sobre papel',
+            description: '30 cm x 40 cm | Óleo sobre papel. "Latido del Villarrica"'
         },
         en: {
             cardTitle: 'Heartbeat of Villarrica',
             title: 'Heartbeat of Villarrica',
-            meta: 'Oil on paper',
-            description: 'Oil on paper. "Heartbeat of Villarrica"'
+            meta: '30 x 40 cm · Oil on paper',
+            description: '30 cm x 40 cm | Oil on paper. "Heartbeat of Villarrica"'
         }
     },
     colorespucon: {

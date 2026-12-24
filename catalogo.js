@@ -236,8 +236,8 @@ const CATALOG_ITEMS = [
         medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Volcán vista sur', meta: 'Óleo sobre papel' },
-        en: { title: 'Volcano South View', meta: 'Oil on paper' }
+        es: { title: 'Volcán vista sur', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Volcano South View', meta: '30 x 40 cm · Oil on paper' }
     },
     {
         id: 'villarrica',
@@ -245,8 +245,8 @@ const CATALOG_ITEMS = [
         medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Latido del Villarrica', meta: 'Óleo sobre papel' },
-        en: { title: 'Heartbeat of Villarrica', meta: 'Oil on paper' }
+        es: { title: 'Latido del Villarrica', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Heartbeat of Villarrica', meta: '30 x 40 cm · Oil on paper' }
     },
     // Sur, color y contraste
     {
@@ -274,8 +274,8 @@ const CATALOG_ITEMS = [
         medium: 'acrilico',
         price: null,
         sold: true,
-        es: { title: 'Simultáneo', meta: 'Acrílico · 3 vistas' },
-        en: { title: 'Simultaneous', meta: 'Acrylic · 3 views' }
+        es: { title: 'Simultáneo', meta: '100 x 100 cm · Acrílico · 3 vistas' },
+        en: { title: 'Simultaneous', meta: '100 x 100 cm · Acrylic · 3 views' }
     },
     // Flores y botánica delicada
     {
@@ -340,8 +340,8 @@ const CATALOG_ITEMS = [
         medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Jardín secreto', meta: '30 x 40 cm · Óleo' },
-        en: { title: 'Secret Garden', meta: '30 x 40 cm · Oil' }
+        es: { title: 'Jardín secreto', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Secret Garden', meta: '30 x 40 cm · Oil on paper' }
     }
 ];
 
