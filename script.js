@@ -73,7 +73,7 @@ const TRANSLATIONS = {
         training: {
             eyebrow: 'Formación continua',
             title: 'Cursos y Talleres',
-            y2026Label: '2026 · Mayo a diciembre',
+            y2026Label: '2026',
             y2026List: '<li><strong>Aspectos Técnicos del Dibujo</strong><span>Universidad de La Frontera, Pucón, Chile</span></li><li><strong>Curso de Acuarela</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Naturaleza de las Flores</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Ilustración y Narración Gráfica</strong><span>Acuarela botánica y fauna · Biblioteca Municipal Mariano Latorre, Pucón</span></li>',
             y2025List: '<li><strong>Taller de Arte Abstracto</strong><span>Casa de la Cultura, Pucón, Chile</span></li><li><strong>Clínica de Pintura y Dibujo de Figura Humana</strong><span>Universidad de La Frontera, Pucón, Chile</span></li>',
             y2024List: '<li><strong>Taller de Arte Abstracto</strong><span>Casa de la Cultura, Pucón, Chile</span></li>'
@@ -165,7 +165,7 @@ const TRANSLATIONS = {
         training: {
             eyebrow: 'Continuing education',
             title: 'Courses & Workshops',
-            y2026Label: '2026 · May to December',
+            y2026Label: '2026',
             y2026List: '<li><strong>Technical Aspects of Drawing</strong><span>Universidad de La Frontera, Pucón, Chile</span></li><li><strong>Watercolor Course</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Nature of Flowers</strong><span>Pontificia Universidad Católica de Chile</span></li><li><strong>Illustration & Visual Storytelling</strong><span>Botanical & wildlife watercolor · Biblioteca Municipal Mariano Latorre, Pucón</span></li>',
             y2025List: '<li><strong>Abstract Art Workshop</strong><span>Casa de la Cultura, Pucón, Chile</span></li><li><strong>Painting & Figure Drawing Clinic</strong><span>Universidad de La Frontera, Pucón, Chile</span></li>',
             y2024List: '<li><strong>Abstract Art Workshop</strong><span>Casa de la Cultura, Pucón, Chile</span></li>'
