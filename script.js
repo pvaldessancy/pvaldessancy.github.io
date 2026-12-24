@@ -204,14 +204,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Alma',
             title: 'Alma',
-            meta: '70 x 100 cm · Acrílico técnica mixta',
-            description: 'Acrílico técnica mixta, 70 cm x 100 cm'
+            meta: '70 x 100 cm · Acrílico',
+            description: '70 cm x 100 cm | Acrílico.'
         },
         en: {
             cardTitle: 'Alma',
             title: 'Alma',
-            meta: '70 x 100 cm · Mixed media acrylic',
-            description: 'Mixed media acrylic, 70 cm x 100 cm.'
+            meta: '70 x 100 cm · Acrylic',
+            description: '70 cm x 100 cm | Acrylic.'
         }
     },
     umbral: {
@@ -355,14 +355,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Volcán vista sur',
             title: 'Volcán vista sur',
-            meta: '',
-            description: '"Volcán vista sur"'
+            meta: 'Óleo sobre papel',
+            description: 'Óleo sobre papel. "Volcán vista sur"'
         },
         en: {
             cardTitle: 'Volcano South View',
             title: 'Volcano South View',
-            meta: '',
-            description: '"Volcano South View"'
+            meta: 'Oil on paper',
+            description: 'Oil on paper. "Volcano South View"'
         }
     },
     refugio: {
@@ -370,14 +370,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Refugio en el sur',
             title: 'Refugio en el sur',
-            meta: '',
-            description: '"Refugio en el sur"'
+            meta: '30 x 40 cm · Óleo sobre papel',
+            description: '30 cm x 40 cm | Óleo sobre papel. "Refugio en el sur"'
         },
         en: {
             cardTitle: 'Refuge in the South',
             title: 'Refuge in the South',
-            meta: '',
-            description: '"Refuge in the South"'
+            meta: '30 x 40 cm · Oil on paper',
+            description: '30 cm x 40 cm | Oil on paper. "Refuge in the South"'
         }
     },
     fungi: {
@@ -385,14 +385,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Reino fungi',
             title: 'Reino fungi',
-            meta: '',
-            description: '"Reino fungi"'
+            meta: '40 x 100 cm · Acrílico',
+            description: '40 cm x 100 cm | Acrílico. "Reino fungi"'
         },
         en: {
             cardTitle: 'Fungi Kingdom',
             title: 'Fungi Kingdom',
-            meta: '',
-            description: '"Fungi Kingdom"'
+            meta: '40 x 100 cm · Acrylic',
+            description: '40 cm x 100 cm | Acrylic. "Fungi Kingdom"'
         }
     },
     peonias: {
@@ -400,14 +400,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Peonías',
             title: 'Peonías',
-            meta: '',
-            description: '"Peonías"'
+            meta: '25 x 25 cm · Acuarela',
+            description: '25 cm x 25 cm | Acuarela. "Peonías"'
         },
         en: {
             cardTitle: 'Peonies',
             title: 'Peonies',
-            meta: '',
-            description: '"Peonies"'
+            meta: '25 x 25 cm · Watercolor',
+            description: '25 cm x 25 cm | Watercolor. "Peonies"'
         }
     },
     simultaneo: {
@@ -416,14 +416,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Simultáneo',
             title: 'Simultáneo',
-            meta: '3 vistas',
-            description: '"Simultáneo" (3 vistas).'
+            meta: 'Acrílico · 3 vistas',
+            description: 'Acrílico. "Simultáneo" (3 vistas).'
         },
         en: {
             cardTitle: 'Simultaneous',
             title: 'Simultaneous',
-            meta: '3 views',
-            description: '"Simultaneous" (3 views).'
+            meta: 'Acrylic · 3 views',
+            description: 'Acrylic. "Simultaneous" (3 views).'
         }
     },
     villarrica: {
@@ -431,14 +431,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Latido del Villarrica',
             title: 'Latido del Villarrica',
-            meta: '',
-            description: '"Latido del Villarrica"'
+            meta: 'Óleo sobre papel',
+            description: 'Óleo sobre papel. "Latido del Villarrica"'
         },
         en: {
             cardTitle: 'Heartbeat of Villarrica',
             title: 'Heartbeat of Villarrica',
-            meta: '',
-            description: '"Heartbeat of Villarrica"'
+            meta: 'Oil on paper',
+            description: 'Oil on paper. "Heartbeat of Villarrica"'
         }
     },
     colorespucon: {
@@ -521,14 +521,14 @@ const ARTWORKS = {
         es: {
             cardTitle: 'Magnolio',
             title: 'Magnolio',
-            meta: '30 x 25 cm · Acrílico y acuarela',
-            description: '30 cm x 25 cm | Acrílico y acuarela. "Magnolio"'
+            meta: '30 x 25 cm · Acuarela',
+            description: '30 cm x 25 cm | Acuarela. "Magnolio"'
         },
         en: {
             cardTitle: 'Magnolia',
             title: 'Magnolia',
-            meta: '30 x 25 cm · Acrylic & watercolor',
-            description: '30 cm x 25 cm | Acrylic & watercolor. "Magnolia"'
+            meta: '30 x 25 cm · Watercolor',
+            description: '30 cm x 25 cm | Watercolor. "Magnolia"'
         }
     }
 };

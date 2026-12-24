@@ -159,8 +159,8 @@ const CATALOG_ITEMS = [
         medium: 'acrilico',
         price: '$ 150.000',
         sold: false,
-        es: { title: 'Alma', meta: '70 x 100 cm · Acrílico técnica mixta' },
-        en: { title: 'Alma', meta: '70 x 100 cm · Mixed media acrylic' }
+        es: { title: 'Alma', meta: '70 x 100 cm · Acrílico' },
+        en: { title: 'Alma', meta: '70 x 100 cm · Acrylic' }
     },
     // Fila 2: Presencia, identidad y paisaje rural
     {
@@ -233,20 +233,20 @@ const CATALOG_ITEMS = [
     {
         id: 'volcan',
         src: 'img/Volcan vista sur.png',
-        medium: 'vendida',
+        medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Volcán vista sur', meta: 'Obra vendida' },
-        en: { title: 'Volcano South View', meta: 'Sold artwork' }
+        es: { title: 'Volcán vista sur', meta: 'Óleo sobre papel' },
+        en: { title: 'Volcano South View', meta: 'Oil on paper' }
     },
     {
         id: 'villarrica',
         src: 'img/Latido del Villarrica.jpg',
-        medium: 'vendida',
+        medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Latido del Villarrica', meta: 'Obra vendida' },
-        en: { title: 'Heartbeat of Villarrica', meta: 'Sold artwork' }
+        es: { title: 'Latido del Villarrica', meta: 'Óleo sobre papel' },
+        en: { title: 'Heartbeat of Villarrica', meta: 'Oil on paper' }
     },
     // Sur, color y contraste
     {
@@ -261,31 +261,31 @@ const CATALOG_ITEMS = [
     {
         id: 'refugio',
         src: 'img/Refugio en el sur.png',
-        medium: 'vendida',
+        medium: 'oleo',
         price: null,
         sold: true,
-        es: { title: 'Refugio en el sur', meta: 'Obra vendida' },
-        en: { title: 'Refuge in the South', meta: 'Sold artwork' }
+        es: { title: 'Refugio en el sur', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Refuge in the South', meta: '30 x 40 cm · Oil on paper' }
     },
     {
         id: 'simultaneo',
         src: 'img/Simultaneo 1.jpg',
         images: ['img/Simultaneo 1.jpg', 'img/Simultaneo 2.jpg', 'img/Simultaneo 3.jpg'],
-        medium: 'vendida',
+        medium: 'acrilico',
         price: null,
         sold: true,
-        es: { title: 'Simultáneo', meta: 'Obra vendida · 3 vistas' },
-        en: { title: 'Simultaneous', meta: 'Sold artwork · 3 views' }
+        es: { title: 'Simultáneo', meta: 'Acrílico · 3 vistas' },
+        en: { title: 'Simultaneous', meta: 'Acrylic · 3 views' }
     },
     // Flores y botánica delicada
     {
         id: 'peonias',
         src: 'img/Peonias.png',
-        medium: 'vendida',
+        medium: 'acuarela',
         price: null,
         sold: true,
-        es: { title: 'Peonías', meta: 'Obra vendida' },
-        en: { title: 'Peonies', meta: 'Sold artwork' }
+        es: { title: 'Peonías', meta: '25 x 25 cm · Acuarela' },
+        en: { title: 'Peonies', meta: '25 x 25 cm · Watercolor' }
     },
     {
         id: 'magnolio',
@@ -293,8 +293,8 @@ const CATALOG_ITEMS = [
         medium: 'acuarela',
         price: null,
         sold: true,
-        es: { title: 'Magnolio', meta: '30 x 25 cm · Acrílico y acuarela' },
-        en: { title: 'Magnolia', meta: '30 x 25 cm · Acrylic & watercolor' }
+        es: { title: 'Magnolio', meta: '30 x 25 cm · Acuarela' },
+        en: { title: 'Magnolia', meta: '30 x 25 cm · Watercolor' }
     },
     {
         id: 'lilium',
@@ -318,11 +318,11 @@ const CATALOG_ITEMS = [
     {
         id: 'fungi',
         src: 'img/Reino fungi.png',
-        medium: 'vendida',
+        medium: 'acrilico',
         price: null,
         sold: true,
-        es: { title: 'Reino fungi', meta: 'Obra vendida' },
-        en: { title: 'Fungi Kingdom', meta: 'Sold artwork' }
+        es: { title: 'Reino fungi', meta: '40 x 100 cm · Acrílico' },
+        en: { title: 'Fungi Kingdom', meta: '40 x 100 cm · Acrylic' }
     },
     {
         id: 'flora',
