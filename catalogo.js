@@ -190,6 +190,15 @@ const CATALOG_ITEMS = [
         es: { title: 'Granero', meta: '30 x 40 cm · Óleo sobre papel' },
         en: { title: 'Barn', meta: '30 x 40 cm · Oil on paper' }
     },
+    {
+        id: 'volcanprimavera',
+        src: 'img/volcan primavera.jpg',
+        medium: 'oleo',
+        price: '$ 90.000',
+        sold: false,
+        es: { title: 'Volcán Villarrica en primavera', meta: '30 x 40 cm · Óleo sobre papel' },
+        en: { title: 'Villarrica Volcano in Spring', meta: '30 x 40 cm · Oil on paper' }
+    },
     // Fila 3: Botánica y bosque en acuarela
     {
         id: 'danza',
