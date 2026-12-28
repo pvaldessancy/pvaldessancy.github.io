@@ -29,11 +29,32 @@ const TRANSLATIONS = {
         hero: {
             imgAlt: 'Paula Valdés Sancy - Portada',
             eyebrow: 'Pucón · Sur de Chile',
-            title: 'Bienvenidos',
-            subtext: 'Explora una mirada poética y emocional a través del color y la textura.',
-            ctaGallery: 'Explorar colección',
-            ctaShop: 'Comprar',
+            title: 'Naturaleza, color y emoción',
+            subtext: 'Pinturas originales en acrílico, acuarela y óleo inspiradas en los lagos, montañas y bosques del sur de Chile.',
+            ctaGallery: 'Explorar obras',
+            ctaShop: 'Ver disponibles',
             ctaContact: 'Contacto'
+        },
+        ribbon: {
+            c1: 'Obra original y firmada',
+            c2: 'Envíos hasta tu ciudad'
+        },
+        featured: {
+            eyebrow: 'Selección actual',
+            title: 'Obras destacadas',
+            cta: 'Ver catálogo completo →'
+        },
+        newsletter: {
+            eyebrow: 'Lista de correo',
+            title: 'Sé el primero en descubrir nuevas colecciones',
+            floatTab: 'Sé el primero en descubrir nuevas colecciones',
+            subtext: 'Recibe acceso anticipado a exposiciones, lanzamientos exclusivos y obras disponibles.',
+            label: 'Correo electrónico',
+            placeholder: 'Tu correo electrónico',
+            button: 'Suscribirme',
+            success: '¡Gracias! Se abrirá tu correo para confirmar tu inscripción.',
+            subject: 'Inscripción a lista de correo',
+            body: email => `Hola Paula, me gustaría inscribirme a tu lista de correo para recibir novedades de tus obras. Mi correo es: ${email}`
         },
         about: {
             eyebrow: 'La artista',
@@ -122,11 +143,32 @@ const TRANSLATIONS = {
         hero: {
             imgAlt: 'Paula Valdés Sancy - Cover',
             eyebrow: 'Pucón · Southern Chile',
-            title: 'Welcome',
-            subtext: 'Explore a poetic and emotional gaze shaped through color and texture.',
-            ctaGallery: 'Explore collection',
-            ctaShop: 'Buy',
+            title: 'Nature, color and emotion',
+            subtext: 'Original acrylic, watercolor, and oil paintings inspired by the lakes, mountains, and forests of southern Chile.',
+            ctaGallery: 'Explore works',
+            ctaShop: 'View available',
             ctaContact: 'Contact'
+        },
+        ribbon: {
+            c1: 'Original & signed artwork',
+            c2: 'Shipping to your city'
+        },
+        featured: {
+            eyebrow: 'Current selection',
+            title: 'Featured works',
+            cta: 'View full catalog →'
+        },
+        newsletter: {
+            eyebrow: 'Mailing list',
+            title: 'Be the first to discover new collections',
+            floatTab: 'Be the first to discover new collections',
+            subtext: 'Receive early access to exhibitions, exclusive releases, and available artworks.',
+            label: 'Email address',
+            placeholder: 'Your email address',
+            button: 'Subscribe',
+            success: 'Thank you! Your email client will open to confirm your subscription.',
+            subject: 'Mailing list signup',
+            body: email => `Hi Paula, I would like to join your mailing list for artwork updates. My email is: ${email}`
         },
         about: {
             eyebrow: 'The artist',
@@ -865,6 +907,11 @@ function setLanguage(lang) {
         if (val !== undefined) el.setAttribute('alt', val);
     });
 
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const val = getNestedValue(dict, el.dataset.i18nPlaceholder);
+        if (val !== undefined) el.setAttribute('placeholder', val);
+    });
+
     // Update localized artwork cards & hover labels
     portfolioItems.forEach(item => {
         const data = getWorkDataByItem(item);
@@ -917,6 +964,30 @@ document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
         trackEvent('click_whatsapp', { origen: link.id || 'enlace', pagina: 'portafolio' });
     });
 });
+
+// Newsletter / Mailing list form (static-site safe mailto handoff)
+const newsletterForm = document.getElementById('newsletter-form');
+const newsletterEmail = document.getElementById('newsletter-email');
+const newsletterFeedback = document.getElementById('newsletter-feedback');
+
+if (newsletterForm && newsletterEmail) {
+    newsletterForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const email = newsletterEmail.value.trim();
+        if (!email) return;
+
+        const dict = TRANSLATIONS[currentLang].newsletter;
+        trackEvent('suscripcion_mailing', { pagina: 'portafolio' });
+
+        if (newsletterFeedback) {
+            newsletterFeedback.textContent = dict.success;
+        }
+
+        const mailto = `mailto:p.valdessancy@gmail.com?subject=${encodeURIComponent(dict.subject)}&body=${encodeURIComponent(dict.body(email))}`;
+        window.location.href = mailto;
+        newsletterForm.reset();
+    });
+}
 
 // Initialize language from URL (?lang=en) or saved preference
 (function initLanguage() {

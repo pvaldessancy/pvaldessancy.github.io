@@ -86,7 +86,7 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
 
-    <link rel="stylesheet" href="styles.css?v=2.11.0">
+    <link rel="stylesheet" href="styles.css?v=3.0.0">
 </head>
 
 <body data-lang="es">
@@ -119,23 +119,73 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero-new fade-in" id="home">
-        <div class="hero-img-container">
-            <img src="img/Portada.jpg" alt="Paula Valdés Sancy - Portada" class="hero-main-image"
-                data-i18n-alt="hero.imgAlt">
-            <div class="hero-overlay"></div>
+    <!-- Editorial Hero Section -->
+    <section class="hero-editorial fade-in" id="home">
+        <div class="hero-editorial-grid">
+            <div class="hero-editorial-copy">
+                <span class="eyebrow" data-i18n="hero.eyebrow">Pucón · Sur de Chile</span>
+                <h2 class="hero-editorial-title" data-i18n="hero.title">Naturaleza, color y emoción</h2>
+                <p class="hero-editorial-subtext" data-i18n="hero.subtext">Pinturas originales en acrílico, acuarela y
+                    óleo inspiradas en los lagos, montañas y bosques del sur de Chile.</p>
+                <div class="hero-actions hero-actions-left">
+                    <a href="#gallery" class="btn-elegant" data-i18n="hero.ctaGallery">Explorar obras</a>
+                    <a href="catalogo.html" class="btn-ghost" data-i18n="hero.ctaShop">Ver disponibles</a>
+                </div>
+            </div>
+            <div class="hero-editorial-media">
+                <img src="img/Portada al mar.jpg" alt="Paula Valdés Sancy - Portada" class="hero-editorial-image"
+                    data-i18n-alt="hero.imgAlt">
+            </div>
         </div>
+    </section>
 
-        <div class="hero-content-new">
-            <span class="eyebrow" data-i18n="hero.eyebrow">Pucón · Sur de Chile</span>
-            <h2 class="hero-title" data-i18n="hero.title">Bienvenidos</h2>
-            <p class="hero-subtext" data-i18n="hero.subtext">Explora una mirada poética y emocional a través del color y
-                la textura.</p>
-            <div class="hero-actions">
-                <a href="#gallery" class="btn-elegant" data-i18n="hero.ctaGallery">Explorar colección</a>
-                <a href="catalogo.html" class="btn-ghost" data-i18n="hero.ctaShop">Comprar</a>
-                <a href="#contact" class="btn-ghost" data-i18n="hero.ctaContact">Contacto</a>
+    <!-- Credentials Ribbon -->
+    <div class="credentials-ribbon" aria-label="Destacados">
+        <div class="container credentials-inner">
+            <span data-i18n="ribbon.c1">Obra original y firmada</span>
+            <span class="ribbon-dot" aria-hidden="true">·</span>
+            <span data-i18n="ribbon.c2">Envíos hasta tu ciudad</span>
+        </div>
+    </div>
+
+    <!-- Featured Works Teaser -->
+    <section class="featured-section section-padding">
+        <div class="container">
+            <div class="featured-header fade-element">
+                <div>
+                    <span class="eyebrow" data-i18n="featured.eyebrow">Selección actual</span>
+                    <h2 class="featured-title" data-i18n="featured.title">Obras destacadas</h2>
+                </div>
+                <a href="catalogo.html" class="featured-link" data-i18n="featured.cta">Ver catálogo completo →</a>
+            </div>
+            <div class="featured-grid">
+                <a href="catalogo.html" class="featured-card fade-element">
+                    <div class="featured-img-wrap">
+                        <img src="img/Lago II.jpg" alt="Mallolafquén" loading="lazy">
+                    </div>
+                    <div class="featured-info">
+                        <h3>Mallolafquén</h3>
+                        <p>100 x 130 cm · Acrílico</p>
+                    </div>
+                </a>
+                <a href="catalogo.html" class="featured-card fade-element">
+                    <div class="featured-img-wrap">
+                        <img src="img/Contemplacion.png" alt="Contemplación" loading="lazy">
+                    </div>
+                    <div class="featured-info">
+                        <h3>Contemplación</h3>
+                        <p>70 x 100 cm · Acrílico</p>
+                    </div>
+                </a>
+                <a href="catalogo.html" class="featured-card fade-element">
+                    <div class="featured-img-wrap">
+                        <img src="img/Alma.png" alt="Alma" loading="lazy">
+                    </div>
+                    <div class="featured-info">
+                        <h3>Alma</h3>
+                        <p>70 x 100 cm · Acrílico</p>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
@@ -608,6 +658,30 @@
         </div>
     </section>
 
+    <!-- Newsletter / Mailing List Band -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="container">
+            <div class="newsletter-band fade-element">
+                <div class="newsletter-copy">
+                    <span class="eyebrow" data-i18n="newsletter.eyebrow">Lista de correo</span>
+                    <h2 data-i18n="newsletter.title">Sé el primero en descubrir nuevas colecciones</h2>
+                    <p data-i18n="newsletter.subtext">Recibe acceso anticipado a exposiciones, lanzamientos exclusivos
+                        y obras disponibles.</p>
+                </div>
+                <div class="newsletter-form-wrap">
+                    <form class="newsletter-form" id="newsletter-form">
+                        <label for="newsletter-email" class="sr-only" data-i18n="newsletter.label">Correo electrónico</label>
+                        <input type="email" id="newsletter-email" class="newsletter-input" required
+                            placeholder="Tu correo electrónico" data-i18n-placeholder="newsletter.placeholder">
+                        <button type="submit" class="btn-elegant newsletter-btn"
+                            data-i18n="newsletter.button">Suscribirme</button>
+                    </form>
+                    <p class="newsletter-feedback" id="newsletter-feedback" aria-live="polite"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer / Contact -->
     <footer class="footer" id="contact">
         <div class="container">
@@ -663,6 +737,10 @@
         </div>
     </footer>
 
+    <!-- Pestaña flotante de lista de correo -->
+    <a href="#newsletter" class="newsletter-float-tab" data-i18n="newsletter.floatTab">Sé el primero en descubrir nuevas
+        colecciones</a>
+
     <!-- Botón flotante de WhatsApp -->
     <a id="float-whatsapp"
         href="https://wa.me/56944933271?text=Hola%20Paula%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta."
@@ -674,7 +752,7 @@
         </svg>
     </a>
 
-    <script src="script.js?v=2.14.3"></script>
+    <script src="script.js?v=3.0.0"></script>
 </body>
 
 </html>
