@@ -51,10 +51,12 @@ const TRANSLATIONS = {
             subtext: 'Recibe acceso anticipado a exposiciones, lanzamientos exclusivos y obras disponibles.',
             label: 'Correo electrónico',
             placeholder: 'Tu correo electrónico',
+            nameLabel: 'Nombre',
+            namePlaceholder: 'Tu nombre',
             button: 'Suscribirme',
             success: '¡Gracias! Se abrirá tu correo para confirmar tu inscripción.',
             subject: 'Inscripción a lista de correo',
-            body: email => `Hola Paula, me gustaría inscribirme a tu lista de correo para recibir novedades de tus obras. Mi correo es: ${email}`
+            body: (email, name) => `Hola Paula, me gustaría inscribirme a tu lista de correo para recibir novedades de tus obras.${name ? ` Mi nombre es: ${name}.` : ''} Mi correo es: ${email}`
         },
         about: {
             eyebrow: 'La artista',
@@ -165,10 +167,12 @@ const TRANSLATIONS = {
             subtext: 'Receive early access to exhibitions, exclusive releases, and available artworks.',
             label: 'Email address',
             placeholder: 'Your email address',
+            nameLabel: 'Name',
+            namePlaceholder: 'Your name',
             button: 'Subscribe',
             success: 'Thank you! Your email client will open to confirm your subscription.',
             subject: 'Mailing list signup',
-            body: email => `Hi Paula, I would like to join your mailing list for artwork updates. My email is: ${email}`
+            body: (email, name) => `Hi Paula, I would like to join your mailing list for artwork updates.${name ? ` My name is: ${name}.` : ''} My email is: ${email}`
         },
         about: {
             eyebrow: 'The artist',
@@ -986,6 +990,70 @@ if (newsletterForm && newsletterEmail) {
         const mailto = `mailto:p.valdessancy@gmail.com?subject=${encodeURIComponent(dict.subject)}&body=${encodeURIComponent(dict.body(email))}`;
         window.location.href = mailto;
         newsletterForm.reset();
+    });
+}
+
+// Newsletter Modal (triggered by floating tab)
+const newsletterModal = document.getElementById('newsletter-modal');
+const openNewsletterModalBtn = document.getElementById('open-newsletter-modal');
+const closeNewsletterModalBtn = document.getElementById('close-newsletter-modal');
+const newsletterModalForm = document.getElementById('newsletter-modal-form');
+const newsletterModalName = document.getElementById('newsletter-modal-name');
+const newsletterModalEmail = document.getElementById('newsletter-modal-email');
+const newsletterModalFeedback = document.getElementById('newsletter-modal-feedback');
+
+function openNewsletterModal() {
+    if (!newsletterModal) return;
+    newsletterModal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if (newsletterModalName) {
+        setTimeout(() => newsletterModalName.focus(), 100);
+    }
+}
+
+function closeNewsletterModal() {
+    if (!newsletterModal) return;
+    newsletterModal.classList.remove('open');
+    document.body.style.overflow = '';
+}
+
+if (openNewsletterModalBtn) {
+    openNewsletterModalBtn.addEventListener('click', openNewsletterModal);
+}
+
+if (closeNewsletterModalBtn) {
+    closeNewsletterModalBtn.addEventListener('click', closeNewsletterModal);
+}
+
+if (newsletterModal) {
+    newsletterModal.addEventListener('click', e => {
+        if (e.target === newsletterModal) closeNewsletterModal();
+    });
+}
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && newsletterModal && newsletterModal.classList.contains('open')) {
+        closeNewsletterModal();
+    }
+});
+
+if (newsletterModalForm && newsletterModalEmail) {
+    newsletterModalForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const name = newsletterModalName ? newsletterModalName.value.trim() : '';
+        const email = newsletterModalEmail.value.trim();
+        if (!email) return;
+
+        const dict = TRANSLATIONS[currentLang].newsletter;
+        trackEvent('suscripcion_mailing', { origen: 'modal', pagina: 'portafolio' });
+
+        if (newsletterModalFeedback) {
+            newsletterModalFeedback.textContent = dict.success;
+        }
+
+        const mailto = `mailto:p.valdessancy@gmail.com?subject=${encodeURIComponent(dict.subject)}&body=${encodeURIComponent(dict.body(email, name))}`;
+        window.location.href = mailto;
+        newsletterModalForm.reset();
     });
 }
 

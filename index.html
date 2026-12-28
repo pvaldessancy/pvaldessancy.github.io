@@ -86,7 +86,7 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
 
-    <link rel="stylesheet" href="styles.css?v=3.0.0">
+    <link rel="stylesheet" href="styles.css?v=3.1.0">
 </head>
 
 <body data-lang="es">
@@ -738,8 +738,39 @@
     </footer>
 
     <!-- Pestaña flotante de lista de correo -->
-    <a href="#newsletter" class="newsletter-float-tab" data-i18n="newsletter.floatTab">Sé el primero en descubrir nuevas
-        colecciones</a>
+    <button type="button" class="newsletter-float-tab" id="open-newsletter-modal"
+        data-i18n="newsletter.floatTab">Sé el primero en descubrir nuevas colecciones</button>
+
+    <!-- Modal de suscripción a lista de correo -->
+    <div id="newsletter-modal" class="newsletter-modal" role="dialog" aria-modal="true"
+        aria-labelledby="newsletter-modal-title">
+        <div class="newsletter-modal-dialog">
+            <button type="button" class="newsletter-modal-close" id="close-newsletter-modal" aria-label="Cerrar"
+                data-i18n-aria="lightbox.close">&times;</button>
+            <div class="newsletter-modal-image">
+                <img src="img/flor fondo email.jpeg" alt="Obra botánica de Paula Valdés Sancy" loading="lazy">
+            </div>
+            <div class="newsletter-modal-content">
+                <span class="eyebrow" data-i18n="newsletter.eyebrow">Lista de correo</span>
+                <h2 id="newsletter-modal-title" data-i18n="newsletter.title">Sé el primero en descubrir nuevas
+                    colecciones</h2>
+                <p data-i18n="newsletter.subtext">Recibe acceso anticipado a exposiciones, lanzamientos exclusivos y
+                    obras disponibles.</p>
+                <form class="newsletter-modal-form" id="newsletter-modal-form">
+                    <label for="newsletter-modal-name" class="sr-only" data-i18n="newsletter.nameLabel">Nombre</label>
+                    <input type="text" id="newsletter-modal-name" class="newsletter-modal-input" required
+                        placeholder="Tu nombre" data-i18n-placeholder="newsletter.namePlaceholder">
+                    <label for="newsletter-modal-email" class="sr-only" data-i18n="newsletter.label">Correo
+                        electrónico</label>
+                    <input type="email" id="newsletter-modal-email" class="newsletter-modal-input" required
+                        placeholder="Tu correo electrónico" data-i18n-placeholder="newsletter.placeholder">
+                    <button type="submit" class="btn-elegant newsletter-modal-submit"
+                        data-i18n="newsletter.button">Suscribirme</button>
+                </form>
+                <p class="newsletter-feedback" id="newsletter-modal-feedback" aria-live="polite"></p>
+            </div>
+        </div>
+    </div>
 
     <!-- Botón flotante de WhatsApp -->
     <a id="float-whatsapp"
@@ -752,7 +783,7 @@
         </svg>
     </a>
 
-    <script src="script.js?v=3.0.0"></script>
+    <script src="script.js?v=3.1.0"></script>
 </body>
 
 </html>

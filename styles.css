@@ -1279,7 +1279,9 @@ body[data-lang="en"] [data-lang-only="es"] {
     right: 96px;
     background-color: var(--primary-color);
     color: #ffffff;
-    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-body);
     font-size: 0.85rem;
     font-weight: 400;
     letter-spacing: 0.02em;
@@ -1295,6 +1297,127 @@ body[data-lang="en"] [data-lang-only="es"] {
     transform: translateY(-2px);
 }
 
+/* Newsletter Modal (split layout with botanical image) */
+.newsletter-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2100;
+    background-color: rgba(16, 22, 24, 0.72);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 1.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter-modal.open {
+    display: flex;
+    animation: fadeOverlay 0.25s ease forwards;
+}
+
+.newsletter-modal-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 820px;
+    background-color: var(--surface-color);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    box-shadow: var(--shadow-lg);
+    animation: zoomInSoft 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.newsletter-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(31, 43, 46, 0.16);
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--primary-color);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.newsletter-modal-close:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.newsletter-modal-image {
+    background-color: #ece8e0;
+    min-height: 360px;
+}
+
+.newsletter-modal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.newsletter-modal-content {
+    padding: 3rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.newsletter-modal-content h2 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+    font-weight: 400;
+    color: var(--primary-color);
+    margin: 0.35rem 0 0.75rem;
+    line-height: 1.25;
+}
+
+.newsletter-modal-content > p {
+    font-size: 0.94rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.newsletter-modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.newsletter-modal-input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid rgba(31, 43, 46, 0.22);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--primary-color);
+    background-color: var(--bg-color);
+}
+
+.newsletter-modal-input:focus {
+    outline: none;
+    border-color: var(--accent-teal);
+    box-shadow: 0 0 0 3px rgba(43, 111, 120, 0.14);
+}
+
+.newsletter-modal-submit {
+    width: 100%;
+    cursor: pointer;
+    margin-top: 0.25rem;
+}
+
 @media screen and (max-width: 768px) {
     .newsletter-float-tab {
         right: 84px;
@@ -1305,6 +1428,21 @@ body[data-lang="en"] [data-lang-only="es"] {
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
+    }
+
+    .newsletter-modal-dialog {
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+        overflow-y: auto;
+    }
+
+    .newsletter-modal-image {
+        min-height: 200px;
+        max-height: 220px;
+    }
+
+    .newsletter-modal-content {
+        padding: 2rem 1.5rem;
     }
 }
 
