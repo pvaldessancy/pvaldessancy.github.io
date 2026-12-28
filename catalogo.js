@@ -135,8 +135,8 @@ const CATALOG_ITEMS = [
     // Fila 1: Lagos, horizontes y atmósferas
     {
         id: 'mallolafquen',
-        src: 'img/Lago II.jpg',
-        images: ['img/Lago II.jpg', 'img/Lago II lateral.jpeg'],
+        src: 'img/Lago II.webp',
+        images: ['img/Lago II.webp', 'img/Lago II lateral.webp'],
         medium: 'acrilico',
         price: '$ 350.000',
         sold: false,
@@ -145,7 +145,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'magic',
-        src: 'img/Magic Mountains.png',
+        src: 'img/Magic Mountains.webp',
         medium: 'acrilico',
         price: '$ 120.000',
         sold: false,
@@ -154,8 +154,8 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'alma',
-        src: 'img/Alma.png',
-        images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
+        src: 'img/Alma.webp',
+        images: ['img/Alma.webp', 'img/Alma 1.webp', 'img/Alma 2.webp'],
         medium: 'acrilico',
         price: '$ 150.000',
         sold: false,
@@ -165,7 +165,7 @@ const CATALOG_ITEMS = [
     // Fila 2: Presencia, identidad y paisaje rural
     {
         id: 'contemplacion',
-        src: 'img/Contemplacion.png',
+        src: 'img/Contemplacion.webp',
         medium: 'acrilico',
         price: '$ 180.000',
         sold: false,
@@ -174,7 +174,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'rehue',
-        src: 'img/Rehue.jpg',
+        src: 'img/Rehue.webp',
         medium: 'acrilico',
         price: '$ 180.000',
         sold: false,
@@ -183,7 +183,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'granero',
-        src: 'img/Granero.png',
+        src: 'img/Granero.webp',
         medium: 'oleo',
         price: '$ 90.000',
         sold: false,
@@ -192,7 +192,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'volcanprimavera',
-        src: 'img/volcan primavera.jpg',
+        src: 'img/volcan primavera.webp',
         medium: 'oleo',
         price: '$ 90.000',
         sold: false,
@@ -202,7 +202,7 @@ const CATALOG_ITEMS = [
     // Fila 3: Botánica y bosque en acuarela
     {
         id: 'danza',
-        src: 'img/Danza de las flores.png',
+        src: 'img/Danza de las flores.webp',
         medium: 'acuarela',
         price: '$ 160.000',
         sold: false,
@@ -211,7 +211,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'rododendros',
-        src: 'img/Rododendros.jpg',
+        src: 'img/Rododendros.webp',
         medium: 'acuarela',
         price: '$ 160.000',
         sold: false,
@@ -220,7 +220,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'memorias',
-        src: 'img/Memorias del bosque.png',
+        src: 'img/Memorias del bosque.webp',
         medium: 'acuarela',
         price: '$ 160.000',
         sold: false,
@@ -232,7 +232,7 @@ const CATALOG_ITEMS = [
     // Luz, volcán y montaña
     {
         id: 'umbral',
-        src: 'img/Umbral de Luz.png',
+        src: 'img/Umbral de Luz.webp',
         medium: 'acrilico',
         price: null,
         sold: true,
@@ -241,7 +241,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'volcan',
-        src: 'img/Volcan vista sur.png',
+        src: 'img/Volcan vista sur.webp',
         medium: 'oleo',
         price: null,
         sold: true,
@@ -250,7 +250,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'villarrica',
-        src: 'img/Latido del Villarrica.jpg',
+        src: 'img/Latido del Villarrica.webp',
         medium: 'oleo',
         price: null,
         sold: true,
@@ -260,7 +260,7 @@ const CATALOG_ITEMS = [
     // Sur, color y contraste
     {
         id: 'colorespucon',
-        src: 'img/Colores de Pucon.jpg',
+        src: 'img/Colores de Pucon.webp',
         medium: 'acrilico',
         price: null,
         sold: true,
@@ -269,7 +269,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'refugio',
-        src: 'img/Refugio en el sur.png',
+        src: 'img/Refugio en el sur.webp',
         medium: 'oleo',
         price: null,
         sold: true,
@@ -278,8 +278,8 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'simultaneo',
-        src: 'img/Simultaneo 1.jpg',
-        images: ['img/Simultaneo 1.jpg', 'img/Simultaneo 2.jpg', 'img/Simultaneo 3.jpg'],
+        src: 'img/Simultaneo 1.webp',
+        images: ['img/Simultaneo 1.webp', 'img/Simultaneo 2.webp', 'img/Simultaneo 3.webp'],
         medium: 'acrilico',
         price: null,
         sold: true,
@@ -289,7 +289,7 @@ const CATALOG_ITEMS = [
     // Flores y botánica delicada
     {
         id: 'peonias',
-        src: 'img/Peonias.png',
+        src: 'img/Peonias.webp',
         medium: 'acuarela',
         price: null,
         sold: true,
@@ -298,7 +298,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'magnolio',
-        src: 'img/Magnolio.jpeg',
+        src: 'img/Magnolio.webp',
         medium: 'acuarela',
         price: null,
         sold: true,
@@ -307,7 +307,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'lilium',
-        src: 'img/Lilium.jpeg',
+        src: 'img/Lilium.webp',
         medium: 'acuarela',
         price: null,
         sold: true,
@@ -317,7 +317,7 @@ const CATALOG_ITEMS = [
     // Naturaleza silvestre, bosque y fauna
     {
         id: 'floressilvestres',
-        src: 'img/Flores silvestres.jpeg',
+        src: 'img/Flores silvestres.webp',
         medium: 'acuarela',
         price: null,
         sold: true,
@@ -326,7 +326,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'fungi',
-        src: 'img/Reino fungi.png',
+        src: 'img/Reino fungi.webp',
         medium: 'acrilico',
         price: null,
         sold: true,
@@ -335,7 +335,7 @@ const CATALOG_ITEMS = [
     },
     {
         id: 'flora',
-        src: 'img/Flora y fauna en acuarela.png',
+        src: 'img/Flora y fauna en acuarela.webp',
         medium: 'acuarela',
         price: null,
         sold: true,
@@ -345,7 +345,7 @@ const CATALOG_ITEMS = [
     // Cierre botánico
     {
         id: 'jardin',
-        src: 'img/Jardin secreto.jpg',
+        src: 'img/Jardin secreto.webp',
         medium: 'oleo',
         price: null,
         sold: true,

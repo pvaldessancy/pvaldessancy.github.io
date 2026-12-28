@@ -248,7 +248,7 @@ const TRANSLATIONS = {
 const ARTWORKS = {
     alma: {
         imgId: 'img-alma',
-        images: ['img/Alma.png', 'img/Alma 1.jpg', 'img/Alma 2.jpg'],
+        images: ['img/Alma.webp', 'img/Alma 1.webp', 'img/Alma 2.webp'],
         es: {
             cardTitle: 'Alma',
             title: 'Alma',
@@ -324,7 +324,7 @@ const ARTWORKS = {
     },
     mallolafquen: {
         imgId: 'img-lago-ii',
-        images: ['img/Lago II.jpg', 'img/Lago II lateral.jpeg'],
+        images: ['img/Lago II.webp', 'img/Lago II lateral.webp'],
         es: {
             cardTitle: 'Mallolafquén',
             title: 'Mallolafquén',
@@ -460,7 +460,7 @@ const ARTWORKS = {
     },
     simultaneo: {
         imgId: 'img-simultaneo',
-        images: ['img/Simultaneo 1.jpg', 'img/Simultaneo 2.jpg', 'img/Simultaneo 3.jpg'],
+        images: ['img/Simultaneo 1.webp', 'img/Simultaneo 2.webp', 'img/Simultaneo 3.webp'],
         es: {
             cardTitle: 'Simultáneo',
             title: 'Simultáneo',
