@@ -54,9 +54,10 @@ const TRANSLATIONS = {
             nameLabel: 'Nombre',
             namePlaceholder: 'Tu nombre',
             button: 'Suscribirme',
-            success: '¡Gracias! Se abrirá tu correo para confirmar tu inscripción.',
-            subject: 'Inscripción a lista de correo',
-            body: (email, name) => `Hola Paula, me gustaría inscribirme a tu lista de correo para recibir novedades de tus obras.${name ? ` Mi nombre es: ${name}.` : ''} Mi correo es: ${email}`
+            sending: 'Enviando...',
+            success: '¡Gracias por suscribirte! Pronto recibirás novedades en tu correo.',
+            error: 'No se pudo enviar en este momento. Inténtalo nuevamente.',
+            subject: 'Nueva suscripción a lista de correo'
         },
         about: {
             eyebrow: 'La artista',
@@ -170,9 +171,10 @@ const TRANSLATIONS = {
             nameLabel: 'Name',
             namePlaceholder: 'Your name',
             button: 'Subscribe',
-            success: 'Thank you! Your email client will open to confirm your subscription.',
-            subject: 'Mailing list signup',
-            body: (email, name) => `Hi Paula, I would like to join your mailing list for artwork updates.${name ? ` My name is: ${name}.` : ''} My email is: ${email}`
+            sending: 'Sending...',
+            success: 'Thank you for subscribing! You will receive updates in your inbox.',
+            error: 'Could not send right now. Please try again.',
+            subject: 'New mailing list signup'
         },
         about: {
             eyebrow: 'The artist',
@@ -969,7 +971,57 @@ document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
     });
 });
 
-// Newsletter / Mailing list form (static-site safe mailto handoff)
+// Newsletter / Mailing list forms (automatic email notification via FormSubmit)
+const FORMSUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/p.valdessancy@gmail.com';
+
+async function submitNewsletter({ form, emailInput, nameInput, feedbackEl, source }) {
+    const email = emailInput ? emailInput.value.trim() : '';
+    const name = nameInput ? nameInput.value.trim() : '';
+    if (!email) return;
+
+    const dict = TRANSLATIONS[currentLang].newsletter;
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalText = submitBtn ? submitBtn.textContent : '';
+
+    if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = dict.sending;
+    }
+    if (feedbackEl) {
+        feedbackEl.textContent = '';
+    }
+
+    try {
+        const res = await fetch(FORMSUBMIT_ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+                _subject: dict.subject,
+                nombre: name || 'No especificado',
+                correo: email,
+                idioma: currentLang.toUpperCase(),
+                origen: source
+            })
+        });
+
+        if (!res.ok) throw new Error('Network error');
+
+        trackEvent('suscripcion_mailing', { origen: source, pagina: 'portafolio' });
+        if (feedbackEl) feedbackEl.textContent = dict.success;
+        form.reset();
+    } catch (_) {
+        if (feedbackEl) feedbackEl.textContent = dict.error;
+    } finally {
+        if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText || dict.button;
+        }
+    }
+}
+
 const newsletterForm = document.getElementById('newsletter-form');
 const newsletterEmail = document.getElementById('newsletter-email');
 const newsletterFeedback = document.getElementById('newsletter-feedback');
@@ -977,19 +1029,13 @@ const newsletterFeedback = document.getElementById('newsletter-feedback');
 if (newsletterForm && newsletterEmail) {
     newsletterForm.addEventListener('submit', e => {
         e.preventDefault();
-        const email = newsletterEmail.value.trim();
-        if (!email) return;
-
-        const dict = TRANSLATIONS[currentLang].newsletter;
-        trackEvent('suscripcion_mailing', { pagina: 'portafolio' });
-
-        if (newsletterFeedback) {
-            newsletterFeedback.textContent = dict.success;
-        }
-
-        const mailto = `mailto:p.valdessancy@gmail.com?subject=${encodeURIComponent(dict.subject)}&body=${encodeURIComponent(dict.body(email))}`;
-        window.location.href = mailto;
-        newsletterForm.reset();
+        submitNewsletter({
+            form: newsletterForm,
+            emailInput: newsletterEmail,
+            nameInput: null,
+            feedbackEl: newsletterFeedback,
+            source: 'franja'
+        });
     });
 }
 
@@ -1040,20 +1086,13 @@ document.addEventListener('keydown', e => {
 if (newsletterModalForm && newsletterModalEmail) {
     newsletterModalForm.addEventListener('submit', e => {
         e.preventDefault();
-        const name = newsletterModalName ? newsletterModalName.value.trim() : '';
-        const email = newsletterModalEmail.value.trim();
-        if (!email) return;
-
-        const dict = TRANSLATIONS[currentLang].newsletter;
-        trackEvent('suscripcion_mailing', { origen: 'modal', pagina: 'portafolio' });
-
-        if (newsletterModalFeedback) {
-            newsletterModalFeedback.textContent = dict.success;
-        }
-
-        const mailto = `mailto:p.valdessancy@gmail.com?subject=${encodeURIComponent(dict.subject)}&body=${encodeURIComponent(dict.body(email, name))}`;
-        window.location.href = mailto;
-        newsletterModalForm.reset();
+        submitNewsletter({
+            form: newsletterModalForm,
+            emailInput: newsletterModalEmail,
+            nameInput: newsletterModalName,
+            feedbackEl: newsletterModalFeedback,
+            source: 'modal'
+        });
     });
 }
 
