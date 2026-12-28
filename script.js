@@ -36,7 +36,7 @@ const TRANSLATIONS = {
             ctaContact: 'Contacto'
         },
         ribbon: {
-            c1: 'Obra original y firmada',
+            c1: 'Obras únicas, originales y firmadas por la artista',
             c2: 'Envíos hasta tu ciudad'
         },
         featured: {
@@ -153,7 +153,7 @@ const TRANSLATIONS = {
             ctaContact: 'Contact'
         },
         ribbon: {
-            c1: 'Original & signed artwork',
+            c1: 'One-of-a-kind, original and signed artworks',
             c2: 'Shipping to your city'
         },
         featured: {
