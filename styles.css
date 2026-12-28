@@ -308,12 +308,12 @@ body[data-lang="en"] [data-lang-only="es"] {
 }
 
 .hero-editorial-grid {
-    max-width: 1440px;
+    max-width: 100%;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: minmax(320px, 0.9fr) 1.3fr;
+    grid-template-columns: minmax(300px, 0.68fr) 1.6fr;
     align-items: stretch;
-    min-height: clamp(440px, 64vh, 620px);
+    min-height: clamp(460px, 66vh, 650px);
 }
 
 .hero-editorial-copy {
