@@ -991,23 +991,32 @@ async function submitNewsletter({ form, emailInput, nameInput, feedbackEl, sourc
         feedbackEl.textContent = '';
     }
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 8000);
+
     try {
+        const formData = new FormData();
+        formData.append('_subject', dict.subject);
+        formData.append('_captcha', 'false');
+        formData.append('_template', 'table');
+        formData.append('nombre', name || 'No especificado');
+        formData.append('correo', email);
+        formData.append('idioma', currentLang.toUpperCase());
+        formData.append('origen', source);
+
         const res = await fetch(FORMSUBMIT_ENDPOINT, {
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json',
                 'Accept': 'application/json'
             },
-            body: JSON.stringify({
-                _subject: dict.subject,
-                nombre: name || 'No especificado',
-                correo: email,
-                idioma: currentLang.toUpperCase(),
-                origen: source
-            })
+            body: formData,
+            signal: controller.signal
         });
 
-        if (!res.ok) throw new Error('Network error');
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === 'false' || data.success === false) {
+            throw new Error(data.message || 'Request failed');
+        }
 
         trackEvent('suscripcion_mailing', { origen: source, pagina: 'portafolio' });
         if (feedbackEl) feedbackEl.textContent = dict.success;
@@ -1015,6 +1024,7 @@ async function submitNewsletter({ form, emailInput, nameInput, feedbackEl, sourc
     } catch (_) {
         if (feedbackEl) feedbackEl.textContent = dict.error;
     } finally {
+        clearTimeout(timeoutId);
         if (submitBtn) {
             submitBtn.disabled = false;
             submitBtn.textContent = originalText || dict.button;
