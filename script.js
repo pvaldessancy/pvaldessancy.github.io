@@ -567,16 +567,16 @@ const ARTWORKS = {
     rehue: {
         imgId: 'img-rehue',
         es: {
-            cardTitle: 'Rehue',
-            title: 'Rehue',
+            cardTitle: 'Conexión ancestral',
+            title: 'Conexión ancestral',
             meta: '70 x 100 cm · Acrílico',
-            description: '70 cm x 100 cm | Acrílico. "Rehue"'
+            description: '70 cm x 100 cm | Acrílico. "Conexión ancestral"'
         },
         en: {
-            cardTitle: 'Rehue',
-            title: 'Rehue',
+            cardTitle: 'Ancestral Connection',
+            title: 'Ancestral Connection',
             meta: '70 x 100 cm · Acrylic',
-            description: '70 cm x 100 cm | Acrylic. "Rehue"'
+            description: '70 cm x 100 cm | Acrylic. "Ancestral Connection"'
         }
     },
     magnolio: {

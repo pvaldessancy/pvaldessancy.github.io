@@ -178,8 +178,8 @@ const CATALOG_ITEMS = [
         medium: 'acrilico',
         price: '$ 180.000',
         sold: false,
-        es: { title: 'Rehue', meta: '70 x 100 cm · Acrílico' },
-        en: { title: 'Rehue', meta: '70 x 100 cm · Acrylic' }
+        es: { title: 'Conexión ancestral', meta: '70 x 100 cm · Acrílico' },
+        en: { title: 'Ancestral Connection', meta: '70 x 100 cm · Acrylic' }
     },
     {
         id: 'granero',
